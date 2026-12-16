@@ -1,0 +1,9 @@
+Model / Subset,n,Families,TSI_Status,TSI/Gamma,AGR_f/v_%,HG_f/v_%,Beta_AGR,SE,Odds_Ratio,p_value,SD_Family,SD_Area
+1. Full Global Sample (TOM Coding),2002,238,ALERT,0.91,61.1,10.1,0.794,0.072,2.21,0.00e+00,1.389,1.718
+2. Sparse Primary Sample (AUTOTYP Coding),405,150,ALERT,0.48,40.9,12.9,0.853,0.201,2.35,2.25e-05,0.897,1.368
+3. Topologically Connected Families (Size >= 5),1697,50,PASS,2.01,62.9,7.4,1.001,0.077,2.72,0.00e+00,1.463,1.58
+4. Major Macro-Families Only (Size >= 10),1584,31,PASS,2.67,63.1,6.8,0.836,0.078,2.31,0.00e+00,1.341,1.353
+5. Exclude S America (ALERT Macroarea),1676,168,PASS,1.46,70.2,10.4,1.009,0.076,2.74,0.00e+00,1.451,1.697
+6. Exclude Both Americas (Old World + Pacific),1586,135,PASS,1.76,70.8,8.0,1.007,0.077,2.74,0.00e+00,1.418,1.806
+7. South America Only (ALERT Macroarea),326,73,ALERT,0.82,8.4,9.0,0.021,0.244,1.02,0.9331,0.871,0.524
+8. Africa Only (High-TSI Macroarea),700,39,PASS,15.78,86.3,55.6,1.396,0.13,4.04,0.00e+00,2.128,0.464

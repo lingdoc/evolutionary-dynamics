@@ -10,6 +10,7 @@ Comparative evolutionary models rely on geographic and phylogenetic networks to 
 
 ## Studies in This Repository
 
+* **[Blasi et al. (2019)](blasi_et_al_2019/README.md)** — *Linguistic Evolution / Global & Indo-European* (*n* = 2,002 global; *n* = 52 IE): Global TSI = `0.0126` (`ALERT` < Γ = `0.0139`) vs. IE TSI = `0.1502` (`PASS` > Γ = `0.0065`, `0 / 200` posterior alerts); sensitivity reanalysis confirms the subsistence effect in connected families (`OR = 2.72–2.74`) while revealing over-smoothing and a null effect in South America (`OR = 1.02`, *p* = `0.9331`). > *[Human sound systems are shaped by post-Neolithic changes in bite configuration](https://doi.org/10.1126/science.aav3218)*
 * **[Watts et al. (2016)](watts_et_al_2016/README.md)** — *Cultural Evolution / Austronesian* (*n* = 93): Baseline TSI = `0.1258` (Γ = `0.0045`, `0 / 100` posterior alerts), confirming global stability alongside severe sparsity in high-stratification (`0.0280`) and sacrifice (`0.0389`) subsets. > *[Ritual human sacrifice promoted and sustained the evolution of stratified societies](https://doi.org/10.1038/nature17159)*
 
 ---
@@ -31,7 +32,7 @@ Each study directory in this repository follows a standardized layout:
 * `data/` — Original trait tables, coordinates, and phylogenies
 * `results/` — Posterior and sub-sample audit outputs
 * `figures/` — Diagnostic visualizations
-* `01_run_tsi_audit.py` & `02_plot_results.py` — Reproducible execution scripts
+* `01_run_tsi_audit.py`, `02_plot_results.py` & `03_sensitivity_reanalysis.py` — Reproducible audit, plotting, and sensitivity scripts
 * `README.md` — Study findings and data attribution
 
 ---

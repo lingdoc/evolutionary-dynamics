@@ -1,0 +1,7 @@
+Subset,n,TSI,Gamma,Spatial_Comp,Struct_Comp,Struct_P_iso,Status
+IE Full Sample (Joint 1000 km),52,0.150579,0.006302,9,5,0.0192,PASS
+IE Full Sample (Tree Only),52,0.150579,0.006302,1,5,0.0192,PASS
+IE Alive Languages (n=33),33,0.037859,0.010646,11,11,0.0909,PASS
+IE Extinct / Historical (n=19),19,0.141086,0.007843,6,5,0.0526,PASS
+IE Labiodental Present (Y >= 1),35,0.259317,0.005579,8,3,0.0,PASS
+IE Labiodental Absent (Y = 0),17,0.083879,0.009323,7,6,0.0588,PASS
