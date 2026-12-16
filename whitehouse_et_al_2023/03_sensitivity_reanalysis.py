@@ -75,7 +75,7 @@ if __name__ == "__main__":
     aggr = msp["AggrDat"].copy()
     dist_matrix = pv["DistMatrix"].copy()
 
-    aggr_mhg = aggr[aggr["MHG"].notna() & (aggr["MHG_approv"] == 1)].copy()
+    aggr_mhg = aggr[aggr["MHG"].notna() & (aggr["MHG_approv"] == 1) & aggr["SPC1"].notna()].copy()
     table_mhg = aggr_mhg[["NGA", "PolID", "Time", "MHG", "SPC1"]].copy()
     table_mhg["MHG"] = np.round(table_mhg["MHG"])
 
@@ -83,9 +83,9 @@ if __name__ == "__main__":
     for nga, dat in table_mhg.groupby("NGA", sort=False):
         dat = dat.reset_index(drop=True)
         if len(dat) > 1:
-            p1 = dat.iloc[1:, :4].reset_index(drop=True)
-            p1.columns = ["NGA", "PolID", "Time", "MHG_next"]
-            p0 = dat.iloc[:-1, 3:].reset_index(drop=True)
+            p1 = dat.iloc[1:, [0, 1, 2, 3, 4]].reset_index(drop=True)
+            p1.columns = ["NGA", "PolID", "Time", "MHG_next", "SPC1_next"]
+            p0 = dat.iloc[:-1, [3, 4]].reset_index(drop=True)
             regr_list.append(pd.concat([p1, p0], axis=1))
     df = pd.concat(regr_list, ignore_index=True)
     df["Time"] = df["Time"] - 100
@@ -95,18 +95,22 @@ if __name__ == "__main__":
     tips = sorted(df["TreeTip"].unique())
     patristic_glob = compute_patristic_matrix("results/seshat_global_glottolog.nwk", tips, default_dist=20.0)
 
-    space_k, phylo_k = np.zeros(len(df)), np.zeros(len(df))
+    mhg_space_k, mhg_phylo_k = np.zeros(len(df)), np.zeros(len(df))
+    spc_space_k, spc_phylo_k = np.zeros(len(df)), np.zeros(len(df))
+
     for i in range(len(df)):
         t_i, nga_i, tip_i = df.loc[i, "Time"], df.loc[i, "NGA"], df.loc[i, "TreeTip"]
         others = df[df["NGA"] != nga_i]
         tw = np.exp(-np.abs(others["Time"].values - t_i) / 500.0)
+
         sw = np.array([
             np.exp(-float(dist_matrix.loc[nga_i, r["NGA"]]) / 1000.0)
             if (nga_i in dist_matrix.index and r["NGA"] in dist_matrix.columns) else 0.0
             for _, r in others.iterrows()
         ]) * tw
         if sw.sum() > 0:
-            space_k[i] = np.sum(sw * others["MHG"].values) / sw.sum()
+            mhg_space_k[i] = np.sum(sw * others["MHG"].values) / sw.sum()
+            spc_space_k[i] = np.sum(sw * others["SPC1"].values) / sw.sum()
 
         pw = np.array([
             np.exp(-float(patristic_glob.loc[tip_i, r["TreeTip"]]) / 4.0)
@@ -114,21 +118,42 @@ if __name__ == "__main__":
             for _, r in others.iterrows()
         ]) * tw
         if pw.sum() > 0:
-            phylo_k[i] = np.sum(pw * others["MHG"].values) / pw.sum()
+            mhg_phylo_k[i] = np.sum(pw * others["MHG"].values) / pw.sum()
+            spc_phylo_k[i] = np.sum(pw * others["SPC1"].values) / pw.sum()
 
-    df["Space_Kernel"] = space_k
-    df["Phylo_Tree_Kernel"] = phylo_k
+    df["Space_Kernel"] = mhg_space_k
+    df["Phylo_Tree_Kernel"] = mhg_phylo_k
+    df["SPC1_Space_Kernel"] = spc_space_k
+    df["SPC1_Phylo_Kernel"] = spc_phylo_k
 
-    Y = df["MHG_next"]
-    X = sm.add_constant(df[["MHG", "SPC1", "Space_Kernel", "Phylo_Tree_Kernel"]])
-    res = sm.Logit(Y, X).fit(cov_type="cluster", cov_kwds={"groups": df["NGA"]}, disp=False)
-    print(res.summary())
+    # 1. Forward Model: SPC1 -> MHG(t+1) with Spatial & Patristic Kernels
+    Y_mhg = df["MHG_next"]
+    X_mhg = sm.add_constant(df[["MHG", "SPC1", "Space_Kernel", "Phylo_Tree_Kernel"]])
+    res_mhg = sm.Logit(Y_mhg, X_mhg).fit(cov_type="cluster", cov_kwds={"groups": df["NGA"]}, disp=False)
+    print("=== 1. FORWARD MODEL: SPC1 -> MHG(t+1) ===")
+    print(res_mhg.summary())
 
-    out_tbl = pd.DataFrame({
-        "Variable": res.params.index,
-        "Coef": res.params.values,
-        "Clustered_SE": res.bse.values,
-        "z": res.tvalues.values,
-        "p_value": res.pvalues.values,
+    out_mhg = pd.DataFrame({
+        "Variable": res_mhg.params.index,
+        "Coef": res_mhg.params.values,
+        "Clustered_SE": res_mhg.bse.values,
+        "z": res_mhg.tvalues.values,
+        "p_value": res_mhg.pvalues.values,
     })
-    out_tbl.to_csv("results/regression_replication_summary.csv", index=False)
+    out_mhg.to_csv("results/regression_replication_summary.csv", index=False)
+
+    # 2. Reverse / Co-Diffusion Model: MHG -> SPC1(t+1) with Spatial & Patristic Kernels
+    Y_spc = df["SPC1_next"]
+    X_spc = sm.add_constant(df[["SPC1", "MHG", "SPC1_Space_Kernel", "SPC1_Phylo_Kernel"]])
+    res_spc = sm.OLS(Y_spc, X_spc).fit(cov_type="cluster", cov_kwds={"groups": df["NGA"]})
+    print("\n=== 2. REVERSE / CO-DIFFUSION MODEL: MHG -> SPC1(t+1) ===")
+    print(res_spc.summary())
+
+    out_spc = pd.DataFrame({
+        "Variable": res_spc.params.index,
+        "Coef": res_spc.params.values,
+        "Clustered_SE": res_spc.bse.values,
+        "z": res_spc.tvalues.values,
+        "p_value": res_spc.pvalues.values,
+    })
+    out_spc.to_csv("results/reverse_spc1_spatial_summary.csv", index=False)
