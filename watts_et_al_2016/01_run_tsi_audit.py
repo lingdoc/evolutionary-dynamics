@@ -1,6 +1,13 @@
+"""
+watts_et_al_2016/01_run_tsi_audit.py - does the actual TSI audit with the original datasets.
+"""
 import json
 import os
 import difflib
+import re
+import tempfile
+import zipfile
+import numpy as np
 import pandas as pd
 from pytstability import calculate_densities
 from tqdm import tqdm
@@ -108,21 +115,15 @@ def run_audit(df_subset, spatial_km=1000.0, verbose=False):
     )
 
 
-# ==============================================================================
-# AUDIT 1: Baseline Full Dataset (n = 93, spatial_km = 1000.0)
-# ==============================================================================
-print("=" * 72)
-print("AUDIT 1: BASELINE FULL DATASET (n = 93)")
-print("=" * 72)
+# Audit 1: Baseline Full Dataset (n = 93, spatial_km = 1000.0)
+print("\nAudit 1: Baseline Full Dataset (n = 93)")
+print("-" * 72)
 base_res = run_audit(final_df, spatial_km=1000.0, verbose=True)
 print(f"\nTSI Score: {base_res['topological_stability_index']:.6f} | Gamma: {base_res['critical_horizon']:.6f}")
 
-# ==============================================================================
-# AUDIT 2: Spatial Distance Threshold Sweep (500 km to 2,500 km)
-# ==============================================================================
-print("\n" + "=" * 72)
-print("AUDIT 2: SPATIAL DISTANCE SWEEP (500 km - 2,500 km)")
-print("=" * 72)
+# Audit 2: Spatial Distance Threshold Sweep (500 km to 2,500 km)
+print("\nAudit 2: Spatial Distance Sweep (500 km - 2,500 km)")
+print("-" * 72)
 sweep_rows = []
 for km in [500.0, 750.0, 1000.0, 1500.0, 2000.0, 2500.0]:
     res = run_audit(final_df, spatial_km=km, verbose=False)
@@ -138,12 +139,9 @@ for km in [500.0, 750.0, 1000.0, 1500.0, 2000.0, 2500.0]:
     })
 print(pd.DataFrame(sweep_rows).to_string(index=False))
 
-# ==============================================================================
-# AUDIT 3: Trait-Stratified Subsets (High Stratification & Human Sacrifice)
-# ==============================================================================
-print("\n" + "=" * 72)
-print("AUDIT 3: TRAIT-STRATIFIED SUBGRAPHS")
-print("=" * 72)
+# Audit 3: Trait-Stratified Subsets (High Stratification & Human Sacrifice)
+print("\nAudit 3: Trait-Stratified Subgraphs")
+print("-" * 72)
 
 # Detect exact column names for stratification and human sacrifice
 strat_col = [c for c in final_df.columns if "stratification" in c.lower()][0]
@@ -173,12 +171,9 @@ for label, sub in subsets.items():
     })
 print(pd.DataFrame(subset_rows).to_string(index=False))
 
-# ==============================================================================
-# AUDIT 4: 50% Sub-Sampling Stress Test (n = 46, 20 Replicates)
-# ==============================================================================
-print("\n" + "=" * 72)
-print("AUDIT 4: 50% RANDOM SUB-SAMPLING STRESS TEST (n = 46, 20 Replicates)")
-print("=" * 72)
+# Audit 4: 50% Sub-Sampling Stress Test (n = 46, 20 Replicates)
+print("\nAudit 4: 50% Random Sub-Sampling Stress Test (n = 46, 20 Replicates)")
+print("-" * 72)
 
 subsample_rows = []
 for seed in range(20):
@@ -204,17 +199,9 @@ print(f"  Mean TSI   : {sub_df['TSI'].mean():.6f} (Min: {sub_df['TSI'].min():.6f
 print(f"  Mean Gamma : {sub_df['Gamma'].mean():.6f}")
 print(f"  Crash Alerts (TSI < Gamma): {sub_df['Alert'].sum()} / {len(sub_df)}")
 
-import re
-import tempfile
-import zipfile
-import numpy as np
-
-# ==============================================================================
-# AUDIT 5: POSTERIOR TREE UNCERTAINTY SWEEP (100 Sampled Trees from posterior.trees.zip)
-# ==============================================================================
-print("\n" + "=" * 72)
-print("AUDIT 5: POSTERIOR TREE UNCERTAINTY SWEEP (100 Trees)")
-print("=" * 72)
+# Audit 5: Posterior Tree Uncertainty Sweep (100 Sampled Trees from posterior.trees.zip)
+print("\nAudit 5: Posterior Tree Uncertainty Sweep (100 Trees)")
+print("-" * 72)
 
 posterior_path = os.path.join(CLDF_DIR, "posterior.trees.zip")
 
@@ -298,5 +285,6 @@ print(f"  Struct Comp: Mean = {post_df['Struct_Comp'].mean():.2f} "
       f"(Min: {post_df['Struct_Comp'].min()}, Max: {post_df['Struct_Comp'].max()})")
 print(f"  Crash Alerts (TSI < Gamma): {post_df['Alert'].sum()} / {n_sample}")
 
+# save results
 post_df.to_csv("results/posterior_tsi_audit.csv", index=False)
 print("Saved tree-by-tree results to 'results/posterior_tsi_audit.csv'.")

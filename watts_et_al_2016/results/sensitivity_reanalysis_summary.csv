@@ -1,0 +1,6 @@
+Model / Subset,n,TSI_Status,TSI/Gamma,HighStrat_Sac_%,LowModStrat_Sac_%,Beta_HighStrat,SE,Odds_Ratio,p_value
+1. Baseline Logit (n = 93),93,PASS,27.83,64.3,33.8,1.258,0.474,3.52,0.0079
+2. Macroarea-Clustered Logit (n = 93),93,PASS,27.83,64.3,33.8,1.258,0.158,3.52,1.60e-15
+3. Spatial + Phylogenetic Kernel Logit (n = 93),93,PASS,27.83,64.3,33.8,0.929,0.177,2.53,1.61e-07
+4. Western Austronesia / ISEA (Lon < 140E),54,PASS,14.59,66.7,30.3,1.526,0.598,4.6,0.0107
+5. Remote Oceania / Pacific (Lon >= 140E),39,PASS,27.99,57.1,37.5,0.799,0.847,2.22,0.3456
