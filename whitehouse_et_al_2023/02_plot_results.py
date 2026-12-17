@@ -1,3 +1,6 @@
+"""
+whitehouse_et_al_2023/02_plot_results.py - plots the TSI audit results.
+"""
 import os
 import matplotlib.pyplot as plt
 import numpy as np

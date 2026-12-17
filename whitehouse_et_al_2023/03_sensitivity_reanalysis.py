@@ -1,3 +1,6 @@
+"""
+whitehouse_et_al_2023/03_sensitivity_reanalysis.py - reruns the original study with corrections.
+"""
 import os
 import re
 import numpy as np
@@ -8,6 +11,12 @@ import statsmodels.api as sm
 os.makedirs("results", exist_ok=True)
 
 def compute_patristic_matrix(nwk_path, tip_names, default_dist=20.0):
+    """
+    Computes actual network relations based on phylogeny, rather than zero-coding.
+    `nwk_path`          : the newick file with the tree tips/relations
+    `tip_names`         : the list of tips to check
+    `default_dist`      : fallback patristic distance for unlinked language families
+    """
     with open(nwk_path, "r", encoding="utf-8") as fh:
         nwk = fh.read().strip().rstrip(";")
     parent, branch_len, node_counter = {}, {}, 0
@@ -49,6 +58,9 @@ def compute_patristic_matrix(nwk_path, tip_names, default_dist=20.0):
         i += 1
 
     def ancestors(node):
+        """
+        Compute ancestor relations given a node/tip.
+        """
         anc, curr, dist = {node: 0.0}, node, 0.0
         while curr in parent:
             dist += branch_len.get(curr, 1.0)

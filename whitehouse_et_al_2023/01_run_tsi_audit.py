@@ -1,3 +1,6 @@
+"""
+whitehouse_et_al_2023/01_run_tsi_audit.py - does the actual TSI audit with the original datasets.
+"""
 import os
 import re
 import numpy as np
@@ -8,6 +11,12 @@ from pytstability import calculate_densities
 os.makedirs("results", exist_ok=True)
 
 def build_multitier_glottolog_tree(glotto_csv, pol_df, out_tree):
+    """
+    Builds a tree that matches cultural polities with linguistic lineages.
+    `glotto_csv`        : the file containing Glottolog language codes
+    `pol_df`            : the dataframe containing polities
+    `out_tree`          : the new tree that will contain the matched phylogenies
+    """
     gdf = pd.read_csv(glotto_csv, low_memory=False)
     id_to_row = gdf.set_index("ID").to_dict("index")
     level_rank = {"language": 0, "dialect": 1, "family": 2}
@@ -17,7 +26,7 @@ def build_multitier_glottolog_tree(glotto_csv, pol_df, out_tree):
         nm = str(r["Name"]).strip().lower()
         if nm and nm not in name_to_id:
             name_to_id[nm] = str(r["ID"]).strip()
-
+    # the dict of polities and their Glottocodes
     bridge = {
         "latin": "lati1261", "ancient greek": "anci1242", "greek": "mode1248",
         "sanskrit": "sans1269", "vedic sanskrit": "sans1269", "old persian": "oldp1254",
@@ -37,6 +46,9 @@ def build_multitier_glottolog_tree(glotto_csv, pol_df, out_tree):
     }
 
     def get_lineage(gid):
+        """
+        Gets the actual lineage and builds a relationship given the Glottolog id and Family info
+        """
         info = id_to_row.get(gid)
         if not info:
             return [(gid, 1.0)]
@@ -55,6 +67,7 @@ def build_multitier_glottolog_tree(glotto_csv, pol_df, out_tree):
         lineage.append((f"Taxon_{tn}_{gid}", bl))
         return lineage
 
+    # set our storage dicts and get the correspondences with their branch lengths
     trie, branch_lengths = {}, {}
     for _, r in pol_df.drop_duplicates(subset=["TreeTip"]).iterrows():
         pid = r["TreeTip"]
@@ -85,6 +98,13 @@ def build_multitier_glottolog_tree(glotto_csv, pol_df, out_tree):
     return out_tree
 
 def build_ie_calibrated_tree(ie_tree_path, glotto_csv, pol_df, out_tree):
+    """
+    Builds a tree that matches cultural polities with linguistic lineages, using a calibrated input tree.
+    `ie_tree_path`      : the calibrated Newick tree file
+    `glotto_csv`        : the file containing Glottolog language codes
+    `pol_df`            : the dataframe containing polities
+    `out_tree`          : the new tree that will contain the matched phylogenies
+    """
     with open(ie_tree_path, "r", encoding="utf-8") as fh:
         nwk = fh.read().strip()
     raw_tips = re.findall(r"([A-Za-z0-9_<>-]+):[0-9.eE+-]+", nwk)
@@ -101,7 +121,7 @@ def build_ie_calibrated_tree(ie_tree_path, glotto_csv, pol_df, out_tree):
         nm, gc = str(r["Name"]).strip().lower(), str(r["Glottocode"]).strip().lower()
         if nm and gc and nm not in name_to_gcode:
             name_to_gcode[nm] = gc
-
+    # the dict of polities and their Glottocodes for Indo-European
     ie_bridge = {
         "latin": "lati1261", "ancient greek": "anci1242", "greek": "mode1248",
         "sanskrit": "sans1269", "vedic sanskrit": "sans1269", "old persian": "oldp1254",
@@ -114,6 +134,7 @@ def build_ie_calibrated_tree(ie_tree_path, glotto_csv, pol_df, out_tree):
         "armenian": "clas1249", "phrygian": "phry1239",
     }
 
+    # get the polities and their tree tips
     tip_to_pols, matched = {}, []
     for _, r in pol_df.drop_duplicates(subset=["TreeTip"]).iterrows():
         pid = r["TreeTip"]
@@ -140,8 +161,8 @@ def build_ie_calibrated_tree(ie_tree_path, glotto_csv, pol_df, out_tree):
     return out_tree, pd.DataFrame(matched)
 
 if __name__ == "__main__":
-    msp = pyreadr.read_r("data/MSP_TableData.Rdata")
-    pv = pyreadr.read_r("data/PolsVars.Rdata")
+    msp = pyreadr.read_r("data/MSP_TableData.Rdata") # the MSP data
+    pv = pyreadr.read_r("data/PolsVars.Rdata") # the Polities data
     aggr = msp["AggrDat"].copy()
     polities = pv["polities"].copy()
     ngas = pv["NGAs"].copy()
