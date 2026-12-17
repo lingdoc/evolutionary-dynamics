@@ -1,0 +1,6 @@
+matplotlib>=3.7.0
+numpy>=1.24.0
+pandas>=2.0.0
+pyreadr>=0.5.0
+statsmodels>=0.14.0
+git+https://github.com/lingdoc/pytstability.git
