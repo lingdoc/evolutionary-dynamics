@@ -1,3 +1,6 @@
+"""
+blasi_et_al_2019/02_plot_results.py - plots the TSI audit results.
+"""
 import os
 import pandas as pd
 import numpy as np

@@ -1,3 +1,6 @@
+"""
+blasi_et_al_2019/01_run_tsi_audit.py - does the actual TSI audit with the original datasets.
+"""
 import os
 import tempfile
 import numpy as np
@@ -7,17 +10,17 @@ from pytstability import calculate_densities
 
 os.makedirs("results", exist_ok=True)
 
-# ==============================================================================
-# PART A: GLOBAL CROSS-FAMILY DATASET (Blasi et al. 2019 / Tarasov & Uyeda)
-# ==============================================================================
-print("=" * 78)
-print("PART A: GLOBAL CROSS-FAMILY TOPOLOGICAL STABILITY AUDIT")
-print("=" * 78)
+# Part A: Global Cross-Family dataset (Blasi et al. 2019 / Tarasov & Uyeda)
+print()
+print("Part A: Global Cross-Family Topological Stability Audit")
+print("-" * 78)
 
+# first get the data
 wdf_raw = pd.read_csv("data/data_labiodentals_worldwide.csv", sep=";")
 wdf_raw = wdf_raw.dropna(subset=["Glottocode", "Latitude", "Longitude"]).copy()
 wdf_raw["Family_Clean"] = wdf_raw["Family"].fillna("Isolate").astype(str).str.strip()
 
+# then deduplicate
 wdf_lang = (
     wdf_raw.sort_values(by=["Subsistence.TOM", "Subsistence.AUTOTYP", "Labiodentals"], ascending=[True, True, False])
     .drop_duplicates(subset=["Glottocode"], keep="first")
@@ -27,6 +30,12 @@ wdf_lang = (
 print(f"Loaded {len(wdf_raw)} inventory rows -> {len(wdf_lang)} unique Glottocode languages.")
 
 def audit_global_subset(sub_df, label, spatial_km=500.0):
+    """
+    Gets all coded languages and assesses TSI.
+    `sub_df`            : the dataframe to assess
+    `label`             : the label of the dataset
+    `spatial_km`        : the radius for identifying proximity
+    """
     res = calculate_densities(
         data=sub_df,
         id_col="Glottocode",
@@ -53,6 +62,7 @@ def audit_global_subset(sub_df, label, spatial_km=500.0):
         "Status": "PASS" if tsi >= gamma else "ALERT"
     }
 
+# these are the different groupings we want to audit
 global_subsets = [
     ("Global Unique Languages (500 km)", wdf_lang, 500.0),
     ("Global Unique Languages (1000 km)", wdf_lang, 1000.0),
@@ -66,29 +76,32 @@ global_subsets = [
 
 global_rows = [audit_global_subset(sub, lbl, km) for lbl, sub, km in global_subsets]
 
+# also check language areas
 for area_name, area_df in wdf_lang.groupby("Area"):
     if len(area_df) >= 10:
         global_rows.append(audit_global_subset(area_df, f"Area: {area_name}", 500.0))
 
+# write the results
 global_summary_df = pd.DataFrame(global_rows)
 global_summary_df.to_csv("results/global_tsi_audit.csv", index=False)
 print(global_summary_df.to_string(index=False))
 
-# ==============================================================================
-# PART B: INDO-EUROPEAN DIACHRONIC PHYLOGENETIC AUDIT (n = 52)
-# ==============================================================================
-print("\n" + "=" * 78)
-print("PART B: INDO-EUROPEAN PHYLOGENETIC AUDIT (Tree B vs. Tree C, n = 52)")
-print("=" * 78)
+# Part B: Indo-European Diachronic Phylogenetic Audit (n = 52)
+print()
+print("Part B: Indo-European Diachronic Phylogenetic Audit (Tree B vs. Tree C, n = 52)")
+print("-" * 78)
 
+# first get the data
 ie_df = pd.read_csv("data/ie_labiodental_data_d.csv")
 ie_df["glottocode_clean"] = ie_df["glottocode"].fillna("").astype(str).str.strip()
 ie_df["tree_tip_id"] = ie_df["language"].str.strip() + "<" + ie_df["glottocode_clean"] + ">"
 
+# check the phonological patterns
 sound_cols = ["bh", "p", "w", "m", "gw", "gwh", "kw", "dh", "ky", "b"]
 ie_df["labiodental_Y_count"] = (ie_df[sound_cols] == "Y").sum(axis=1)
 ie_df["has_labiodental"] = (ie_df["labiodental_Y_count"] > 0).astype(int)
 
+# use these coordinates/regions if the glottocode isn't tagged with lat/long
 fallback_coords = {
     "Albanian": (41.3, 19.8, "Eurasia"), "Luwian": (37.5, 34.5, "Eurasia"),
     "Hittite": (40.0, 34.6, "Eurasia"), "Classical_Armenian": (40.1, 44.5, "Eurasia"),
@@ -122,7 +135,8 @@ ie_df["Latitude"] = ie_df["language"].map(lambda x: fallback_coords[x][0])
 ie_df["Longitude"] = ie_df["language"].map(lambda x: fallback_coords[x][1])
 ie_df["Macroarea"] = ie_df["language"].map(lambda x: fallback_coords[x][2])
 
-for gl_path in ["Glottolog_Languages.csv", "../Glottolog_Languages.csv"]:
+# get the Glottolog info
+for gl_path in ["Glottolog_Languages.csv", "../Glottolog_Languages.csv", "data/Glottolog_Languages.csv"]:
     if os.path.exists(gl_path):
         gl = pd.read_csv(gl_path).dropna(subset=["Latitude", "Longitude"])
         gl_map = gl.set_index("Glottocode")[["Latitude", "Longitude", "Macroarea"]].to_dict("index")
@@ -135,12 +149,20 @@ for gl_path in ["Glottolog_Languages.csv", "../Glottolog_Languages.csv"]:
                     ie_df.at[idx, "Macroarea"] = gl_map[gc]["Macroarea"]
         break
 
+# get the calibrated trees
 with open("data/indoeuropean-B.tre", "r") as f:
     trees_B = [line.strip() for line in f if line.strip()]
 with open("data/indoeuropean-C.tre", "r") as f:
     trees_C = [line.strip() for line in f if line.strip()]
 
 def eval_ie_tree(sub_df, newick_str, spatial_km=1000.0, use_spatial=True):
+    """
+    Evaluate the TSI of IE languages based on a calibrated tree.
+    `sub_df`            : the IE language dataframe
+    `newick_str`        : full Newick tree string from the posterior sample
+    `spatial_km`        : the distance for grouping languages
+    `use_spatial`       : whether to use spatial distance when calculating TSI
+    """
     with tempfile.NamedTemporaryFile(mode="w", suffix=".nwk", delete=True, encoding="utf-8") as tmp:
         tmp.write(newick_str + "\n")
         tmp.flush()
@@ -158,6 +180,7 @@ def eval_ie_tree(sub_df, newick_str, spatial_km=1000.0, use_spatial=True):
             kwargs["spatial_km"] = spatial_km
         return calculate_densities(**kwargs)
 
+# calculate TSI for IE using both trees
 post_records = []
 for tree_label, tree_list in [("Tree_B", trees_B), ("Tree_C", trees_C)]:
     sample_idx = np.linspace(0, len(tree_list) - 1, min(100, len(tree_list)), dtype=int)
@@ -201,6 +224,7 @@ for lbl, sub, sp in ie_subsets:
         "Status": "PASS" if tsi >= gamma else "ALERT"
     })
 
+# save results
 ie_sub_df = pd.DataFrame(ie_sub_rows)
 ie_sub_df.to_csv("results/ie_subgraph_tsi_audit.csv", index=False)
 print("\n" + ie_sub_df.to_string(index=False))

@@ -1,3 +1,6 @@
+"""
+blasi_et_al_2019/03_sensitivity_reanalysis.py - reruns the original study with sensitivity analysis.
+"""
 import warnings
 import numpy as np
 import pandas as pd
@@ -8,6 +11,7 @@ from pytstability import calculate_densities
 
 warnings.filterwarnings("ignore")
 
+# get the data
 df_raw = pd.read_csv("data/data_labiodentals_worldwide.csv", sep=";")
 df = (
     df_raw.dropna(subset=["Glottocode", "Latitude", "Longitude"])
@@ -23,6 +27,12 @@ fam_counts = df["Family_Clean"].value_counts()
 df["Family_Size"] = df["Family_Clean"].map(fam_counts)
 
 def fit_glmm_sensitivity(sub_df, sub_col, label):
+    """
+    Fits the GLMM on the data for replication.
+    `sub_df`            : the subset of data to check
+    `sub_col`           : the column for regression
+    `label`             : display name for the model/subset scenario
+    """
     sub = sub_df.dropna(subset=[sub_col, "Family_Clean", "Area", "y"]).copy()
     sub["is_agr"] = (sub[sub_col] == "AGR").astype(int)
 
@@ -91,17 +101,15 @@ results = [fit_glmm_sensitivity(sub, col, lbl) for sub, col, lbl in scenarios]
 res_df = pd.DataFrame(results)
 res_df.to_csv("results/sensitivity_glmm_reanalysis.csv", index=False)
 
-print("=" * 110)
-print("SENSITIVITY REANALYSIS: CROSSED RANDOM-EFFECTS GLMM [y ~ AGR + (1 | Family) + (1 | Area)]")
-print("=" * 110)
+print()
+print("Sensitivity Reanalysis: Crossed Random-Effects GLMM [y ~ AGR + (1 | Family) + (1 | Area)]")
+print("-" * 110)
 print(res_df.to_string(index=False))
 
-# ==============================================================================
-# PART 2: STRICT WITHIN-FAMILY PAIRED TEST (Eliminates Cross-Family Smoothing)
-# ==============================================================================
-print("\n" + "=" * 110)
-print("WITHIN-FAMILY STRATIFIED CHECK (Families with >= 2 AGR and >= 2 HG languages)")
-print("=" * 110)
+# Part 2: Strict Within-Family Paired Test (Eliminates Cross-Family Smoothing)
+print()
+print("Within-Family Stratified Check (Families with >= 2 AGR and >= 2 HG languages)")
+print("-" * 110)
 
 mixed_rows = []
 for fam, grp in df.groupby("Family_Clean"):
@@ -117,6 +125,7 @@ for fam, grp in df.groupby("Family_Clean"):
             "Diff_%": round(100.0 * (agr["y"].mean() - hg["y"].mean()), 1)
         })
 
+# save results
 mixed_df = pd.DataFrame(mixed_rows).sort_values("Diff_%", ascending=False)
 mixed_df.to_csv("results/within_family_matched_subsistence.csv", index=False)
 print(mixed_df.to_string(index=False))
