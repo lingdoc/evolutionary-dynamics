@@ -29,7 +29,7 @@ The **Topological Stability Index (TSI)** measures how well-connected a dataset 
 ```text
 watts_et_al_2016/
 ├── data/
-│   ├── phlorest-gray_et_al2009-958d17b/   # Gray et al. (2009) Austronesian phylogenies (CLDF)
+│   ├── phlorest-gray_et_al2009-958d17b/  # Gray et al. (2009) Austronesian phylogenies (CLDF)
 │   ├── abvd_languages.json               # Austronesian Basic Vocabulary Database coordinates
 │   └── watts_2016_data.csv               # Cultural trait dataset (93 Austronesian societies)
 ├── figures/
@@ -38,6 +38,7 @@ watts_et_al_2016/
 │   └── posterior_tsi_audit.csv           # TSI metrics across 100 sampled posterior trees
 ├── 01_run_tsi_audit.py                   # Data alignment & 5-stage pytstability audit
 ├── 02_plot_results.py                    # Script to generate summary figures
+├── 03_sensitivity_reanalysis.py          # Sensitivity analysis
 └── README.md
 ```
 
