@@ -261,5 +261,5 @@ if __name__ == "__main__":
     print(f"\n=== GPBOOST SINGLETON-INSULATED GP-LMM: REVERSE SPC1(t+1) (N={len(df)}) ===")
     print(res_c.to_string(index=False))
 
-    pd.concat(all_summaries, ignore_index=True).to_csv("results/gpboost_singleton_reanalysis.csv", index=False)
-    print("\nSaved GPBoost results to results/gpboost_singleton_reanalysis.csv")
+    pd.concat(all_summaries, ignore_index=True).to_csv("results/gpglmm_reanalysis.csv", index=False)
+    print("\nSaved GPBoost results to results/gpglmm_reanalysis.csv")

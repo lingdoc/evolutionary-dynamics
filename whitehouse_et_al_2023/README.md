@@ -45,7 +45,7 @@ Rather than modeling transitions as uniform 100-year steps across a single tree,
 * **2. Asymmetric Diffusion & No Reverse Causality:** Moralizing religion never predicts future complexity (`MHG -> SPC1`, *p* = 0.199; `MSP -> SPC1`, *p* = 0.140). Globally, binary `MHG` spreads horizontally across neighboring regions (`Space_Kernel`, *p* = 0.003), whereas `SPC1` rises over historical time (`Time_z`, *p* = 0.001–0.017) conditioned by linguistic lineage (`SPC1_Phylo_Kernel`, *p* = 0.034).
 * **3. Multi-Century Complexity (`SPC1_roll300`) Is Rescued Across Connected Clades:** While single-century snapshots (`SPC1(t)`) are null within individual clades, pooling all connected clades passing `TSI > Γ` (*N* = 367 transitions in 2023; *N* = 423 in 2022) and measuring **300-year rolling complexity** (`SPC1_roll300`) recovers a modest positive effect on both binary `MHG` (*p* = 0.041, preserved under L2 penalization) and continuous `MSP` (*p* = 0.021), alongside stronger secular time trends (`Time_z`, *p* = 0.005) and elapsed interval length (`Delta_T`, *p* = 0.006–0.041).
 * **4. Material Sub-Drivers in Turchin et al. (2022) Are Null Under Clade Routing:** Once re-estimated within connected `TSI > Γ` clades with NGA-clustered standard errors and continuous temporal controls, none of the 2022 material variables—neither single-century nor 300-year rolling **military technology** (*p* = 0.283), **cavalry** (*p* = 0.405), **agriculture** (*p* = 0.779), nor **pastoralism** (*p* = 0.835)—significantly predict future `MSP`.
-* **5. Elapsed Sampling Intervals (`Delta_T`) & Singleton-Insulated GP-GLMM (*N* = 656):** Although Seshat is structured on a 100-year grid, filtering out rows with missing religious data (`MSP_approv != 1`) leaves consecutive rows within an NGA separated by **200–500+ years** (`Delta_T = Time_next - Time`), giving transitions longer cumulative exposure windows. Re-estimating the full *N* = 656 dataset with a Gaussian Process Mixed-Effects model (via `GPBoost`, without tree-boosting) that insulates singleton lineages on independent random-effect tracks alongside a continuous 3D space-time exponential GP kernel confirms that excluding singletons does not drive the current conclusions: `SPC1_roll300` becomes non-significant for both binary `MHG` (*p* = 0.577) and continuous `logMSP` (*p* = 0.101), leaving `Delta_T_z` (*p* < 0.001) as the strongest time-varying predictor (while only `Cavalry_roll300`, *p* = 0.003, remains significant globally among the 2022 material drivers).
+* **5. Elapsed Sampling Intervals (`Delta_T`) & Singleton-Insulated GP-GLMM (*N* = 656):** Although Seshat is structured on a 100-year grid, filtering out rows with missing religious data (`MSP_approv != 1`) leaves consecutive rows within an NGA separated by **200–500+ years** (`Delta_T = Time_next - Time`), giving transitions longer cumulative exposure windows. Re-estimating the full *N* = 656 dataset with a Gaussian Process Mixed-Effects model that insulates singleton lineages on independent random-effect tracks alongside a continuous 3D space-time exponential GP kernel confirms that excluding singletons does not drive the current conclusions: `SPC1_roll300` becomes non-significant for both binary `MHG` (*p* = 0.577) and continuous `logMSP` (*p* = 0.101), leaving `Delta_T_z` (*p* < 0.001) as the strongest time-varying predictor (while only `Cavalry_roll300`, *p* = 0.003, remains significant globally among the 2022 material drivers).
 
 ---
 
@@ -55,7 +55,7 @@ Rather than modeling transitions as uniform 100-year steps across a single tree,
 * **Connected Clades (`N >= 5` Polities):** All 8 major families pass `TSI > Γ`, led by Sino-Tibetan (`0.3626`), Afro-Asiatic (`0.0599`), Austronesian (`0.0398`), and Indo-European (`0.0227`).
 * **Primary Analysis — 2023 Multi-Clade Routed Logit (*N* = 367):** `SPC1_roll300` *p* = 0.041, `Delta_T` *p* = 0.041, `Time_z` *p* = 0.005, `MHG -> SPC1` *p* = 0.199.
 * **Follow-Up Analysis — 2022 Multi-Clade Routed OLS (*N* = 423):** `SPC1_roll300` *p* = 0.021, `Delta_T` *p* = 0.006, `MilTech_roll300` *p* = 0.283, `Cavalry_roll300` *p* = 0.405, `Agri_roll300` *p* = 0.779, `MSP -> SPC1` *p* = 0.140.
-* **Full-Sample Singleton-Insulated GPBoost (N = 656):** 2023 `MHG` (`SPC1_roll300` *p* = 0.577, `Delta_T_z` *p* = 0.0005); 2022 `logMSP` (`SPC1_roll300` *p* = 0.101, `Delta_T_z` *p* < 0.001, `Cavalry_roll300` *p* = 0.003, `MilTech_roll300` *p* = 0.312, `Agri_roll300` *p* = 0.076, `Pastor_roll300` *p* = 0.996).
+* **Full-Sample Singleton-Insulated GPGLMM (N = 656):** 2023 `MHG` (`SPC1_roll300` *p* = 0.577, `Delta_T_z` *p* = 0.0005); 2022 `logMSP` (`SPC1_roll300` *p* = 0.101, `Delta_T_z` *p* < 0.001, `Cavalry_roll300` *p* = 0.003, `MilTech_roll300` *p* = 0.312, `Agri_roll300` *p* = 0.076, `Pastor_roll300` *p* = 0.996).
 
 ---
 
@@ -67,14 +67,14 @@ Rather than modeling transitions as uniform 100-year steps across a single tree,
 * `02_plot_results.py` — Generates topological stability comparison plots in `figures/`.
 * `03_sensitivity_reanalysis.py` — Re-analyzes Whitehouse et al. (2023) across global and `TSI > Γ` routed clades (*N* = 367) with MLE and L2-penalized logits.
 * `04_audit_turchin_2022.py` — Audits Turchin et al. (2022) zero-inflation, clade `TSI`, and 300-year rolling multi-driver models (*N* = 423).
-* `05_gpboost_singleton_routing.py` — Re-estimates the full *N* = 656 transition dataset (2023 binary `MHG`, 2022 continuous `logMSP`, and reverse `SPC1`) using a GP-GLMM to insulate singleton lineages on independent random-effect tracks alongside a continuous 3D space-time exponential GP kernel, saving results to `results/gpboost_singleton_reanalysis.csv`.
+* `05_gpglmm_routing.py` — Re-estimates the full *N* = 656 transition dataset (2023 binary `MHG`, 2022 continuous `logMSP`, and reverse `SPC1`) using a GP-GLMM to insulate singleton lineages on independent random-effect tracks alongside a continuous 3D space-time exponential GP kernel, saving results to `results/gpglmm_reanalysis.csv`.
 
 ```bash
 python 01_run_tsi_audit.py
 python 02_plot_results.py
 python 03_sensitivity_reanalysis.py
 python 04_audit_turchin_2022.py
-python 05_gpboost_singleton_routing.py
+python 05_gpglmm_routing.py
 
 ```
 

@@ -7,7 +7,6 @@ from matplotlib.patches import Patch
 os.makedirs("figures", exist_ok=True)
 
 glob_df = pd.read_csv("results/global_tree_audit_summary.csv")
-clade_df = pd.read_csv("results/turchin_2022_tsi_audit.csv")
 
 rows = []
 for _, r in glob_df.iterrows():
@@ -24,17 +23,31 @@ for _, r in glob_df.iterrows():
             "Struct_Comp": int(r["Struct_Comp"]),
         })
 
-for _, r in clade_df.iterrows():
-    sub = str(r["Subset"]).strip()
-    lbl = "Turchin 2022\n(Global 35 NGAs)" if sub == "Global_35_NGAs" else f"{sub}\n(n={int(r['N_Polities'])})"
-    rows.append({
-        "Label": lbl,
-        "Category": "Clade (Pass)" if bool(r["Pass_TSI"]) else "Global (Alert)",
-        "TSI": float(r["TSI"]),
-        "Gamma": float(r["Danger_Horizon"]),
-        "Ratio": float(r["TSI"]) / float(r["Danger_Horizon"]),
-        "Struct_Comp": int(r["Struct_Comp"]),
-    })
+if os.path.exists("results/turchin_2022_tsi_audit.csv"):
+    clade_df = pd.read_csv("results/turchin_2022_tsi_audit.csv")
+    for _, r in clade_df.iterrows():
+        sub = str(r["Subset"]).strip()
+        lbl = "Turchin 2022\n(Global 35 NGAs)" if sub == "Global_35_NGAs" else f"{sub}\n(n={int(r['N_Polities'])})"
+        rows.append({
+            "Label": lbl,
+            "Category": "Clade (Pass)" if bool(r["Pass_TSI"]) else "Global (Alert)",
+            "TSI": float(r["TSI"]),
+            "Gamma": float(r["Danger_Horizon"]),
+            "Ratio": float(r["TSI"]) / float(r["Danger_Horizon"]),
+            "Struct_Comp": int(r["Struct_Comp"]),
+        })
+elif os.path.exists("results/multiclade_tsi_audit.csv"):
+    clade_df = pd.read_csv("results/multiclade_tsi_audit.csv")
+    for _, r in clade_df.iterrows():
+        fam = str(r["Language_Family"]).strip()
+        rows.append({
+            "Label": f"{fam}\n(n={int(r['N_Polities'])})",
+            "Category": "Clade (Pass)" if bool(r["Pass_TSI"]) else "Global (Alert)",
+            "TSI": float(r["TSI"]),
+            "Gamma": float(r["Danger_Horizon"]),
+            "Ratio": float(r["TSI"]) / float(r["Danger_Horizon"]),
+            "Struct_Comp": int(r["Struct_Comp"]),
+        })
 
 plot_df = pd.DataFrame(rows).drop_duplicates(subset=["Label"])
 plot_df = plot_df.sort_values(["Category", "Ratio"], ascending=[False, True]).reset_index(drop=True)
