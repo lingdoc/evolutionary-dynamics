@@ -1,63 +1,84 @@
-# Whitehouse et al. (2019, 2023) & Beheim et al. (2021) — Cultural Evolution / Global Seshat
+# Cultural Evolution & Global Seshat Reanalysis (2019–2023)
 
-* **Domain:** Cultural Evolution / Global & Indo-European (*n* = 292 global polities; *n* = 71 IE polities)
+* **Scope:** Global & Multi-Clade Historical Polities (*n* = 292 global polities across 30–35 Natural Geographic Areas)
 * **Primary Target Study:** Whitehouse et al. (2023), *Testing the Big Gods hypothesis with global historical data: a review and 'retake'*, *Religion, Brain & Behavior* ([DOI: 10.1080/2153599X.2022.2074085](https://doi.org/10.1080/2153599X.2022.2074085))
+* **Follow-Up Multi-Driver Study:** Turchin et al. (2022), *Explaining the rise of moralizing religions*, *Religion, Brain & Behavior* ([DOI](https://doi.org/10.1080/2153599X.2022.2065345))
 * **Prior Debate Studies:** Whitehouse et al. (2019), *Complex societies precede moralizing gods throughout world history*, *Nature* ([DOI: 10.1038/s41586-019-1043-4](https://doi.org/10.1038/s41586-019-1043-4)); Beheim et al. (2021), *Treatment of missing data determined conclusions regarding moralizing gods*, *Nature* ([DOI: 10.1038/s41586-021-03655-4](https://doi.org/10.1038/s41586-021-03655-4))
 
 ---
 
-## Background: The 2019–2023 "Big Gods" Debate
+## TL; DR: The Studies and Current Analysis
 
-Do beliefs in **Moralizing High Gods (MHG)**—supernatural beings that monitor and punish human misconduct—enable small societies to scale up into complex states, or do complex states emerge first and adopt moralizing religions afterward?
+* **The Big Question:** Did belief in all-seeing, punishing "Big Gods" help ancient societies grow into massive empires—or did growing empires invent moralizing religions later to keep order? Recent studies using the Seshat global history database (Whitehouse et al. 2023; Turchin et al. 2022) argued that moralizing religions did not drive social complexity, and that warfare, cavalry, and agriculture drove both instead.
 
-* **2019 (Whitehouse et al.):** Analyzing the Seshat global historical databank across 30 Natural Geographic Areas (NGAs), the authors argued that **Social-Political Complexity (`SPC1`) rises before Moralizing High Gods appear**, challenging the strong form of the "Big Gods" hypothesis.
-* **2021 (Beheim et al.):** A reanalysis demonstrated that the 2019 result hinged on treating missing historical records (`NA`) as true absences; restricting models to directly coded observations reversed or weakened the temporal sequence.
-* **2023 (Whitehouse et al. "Retake"):** Whitehouse et al. returned with an expanded dataset (`N = 656` century-to-century polity transitions) and a revised regression pipeline (`1Anlz_MHG.R` and `2Anlz_SPC1.R`). They concluded that `SPC1` at time \(t\) predicts Moralizing High Gods at \(t + 100\) years (`p = 0.025`), that Moralizing High Gods do not predict future `SPC1` (`p = 0.515`), and that shared linguistic descent (`Phylogeny`, `coef = 23.52`) is the dominant control variable while geographic proximity (`Space`) can be omitted.
+* **The Statistical Catch:** Those studies tested their theories by linking dozens of unrelated world cultures onto a single global family tree and treating uneven historical records as uniform 100-year steps. In reality, mapping ~30 dispersed regions onto a global tree splits the data into 89 disconnected islands with very little shared history, creating a "topological mirage" where standard statistical models either miss real multi-century patterns or mistake random global noise for cause-and-effect.
+
+* **What Happens When We Fix the Math:**
+	1. **"Big Gods" still don't cause empires:** Across every test, moralizing religions never predict future social complexity, confirming that part of the original authors' conclusion.
+	2. **Growing societies do slowly adopt moralizing gods—if you look across centuries:** Single-century snapshots miss the relationship, but when we measure how complex a society has been over a 300-year window within genuinely related language families, rising complexity modestly predicts the later adoption of moralizing religions.
+	3. **Warfare, agriculture, and pastoralism lose their statistical punch:** Once we account for disconnected family trees and the fact that missing historical records often leave 200–500+ year gaps between data points (giving religions more time to appear simply because more time passed), none of the material drivers in Turchin et al. (2022) reliably predict moralizing religion within connected cultural lineages.
+
+* **Why It Matters:** Global historical databases are invaluable, but pooling unrelated cultures as if they were branches of one continuous family tree can produce misleading statistical certainty. Evaluating cultural evolution within connected historical lineages gives a much more reliable picture of how human societies and religions evolved.
 
 ---
 
-## Key Findings
+## Overview & Background
 
-1. **Spatial Diffusion Confounds the Global Picture, and Neither Causal Direction Survives Topological Scrutiny:**
-   * **How Time Is Modeled:** Following Whitehouse et al.'s longitudinal design, each observation tests whether prior state variables at century \(t\) predict outcomes in the next century (\(t + 100\)), while weighting spatial and phylogenetic neighbors by an exponential temporal decay kernel (`exp(-|Δt| / 500 years)`).
-   * **Big Gods → Social-Political Complexity (`MHG -> SPC(t+1)`):** Fails in Whitehouse et al.'s 2023 global model (`p = 0.515`), in our symmetric spatial/phylogenetic OLS (`coef = -0.017, p = 0.160`), and within the Indo-European clade (`p = 0.364`).
-   * **Social-Political Complexity → Big Gods (`SPC1 -> MHG(t+1)`):** Whitehouse et al.'s 2023 finding relied on dropping geographic distance (`Space`) and keeping a flawed `Phylogeny` term. In `1Anlz_MHG.R`, phylogenetic similarity was restricted strictly to contemporaneous polities (`Time == t1`), collapsing **69.2% (`454 / 656`)** of observations to `0.0` and causing quasi-separation (`coef = 23.52, p < 0.001`). While a global NGA-clustered logit still shows a positive `SPC1` slope (`coef = 2.63, p = 0.001`), that estimate is pooled across a severely fragmented global graph (`TSI = 0.0030 < Γ`) alongside strong horizontal geographic diffusion (`Space_Kernel`, `coef = 3.49, p = 0.002`). Once restricted to a topologically connected clade where comparative estimation is valid (**Indo-European**), the effect of prior `SPC1` on future MHG adoption disappears (`coef = -6.10, p = 0.300`).
-2. **Asymmetric Diffusion: `MHG` Spreads Horizontally Across Space, While `SPC1` Tracks Vertical Linguistic Lineages:**
-   * Linguistic trees serve as the standard independent proxy for deep population ancestry, whereas moralizing religions are proselytizing systems that frequently cross language boundaries. Replacing the `69.2%`-zero artifact with continuous exponential distance kernels (`exp(-d / 1000 km)`) and a Glottolog patristic tree kernel (`Phylo_Tree_Kernel`) with NGA-clustered standard errors reveals a sharp contrast in how the two traits spread: **horizontal geographic proximity (`Space_Kernel`, `coef = 3.49, p = 0.002`) strongly predicts `MHG` adoption while vertical linguistic descent is null (`coef = 1.53, p = 0.385`)**. Conversely, in the symmetric complexity model, **next-century `SPC1` tracks vertical linguistic/demographic ancestry (`SPC1_Phylo_Kernel`, `coef = 0.106, p = 0.028`) with weaker horizontal spillover (`SPC1_Space_Kernel`, `coef = 0.063, p = 0.088`)**. Rather than one trait causing the other in isolation, moralizing religions spread across neighboring regions while state complexity exhibits stronger continuity within related linguistic lineages.
-3. **Why Global Seshat Phylogenetic Models Break Down (`pytstability`):**
-   * Because Seshat samples 30 widely dispersed regions across unrelated language families, mapping the global sample onto a real **Glottolog `Family_ID` tree** fractures the network into **89–102 disconnected lineage components**. This drops `TSI` to `0.0030`—well below the Dynamic Danger Horizon (`Γ = 0.0174`)—triggering a `PIPELINE CRASH ALERT`. Restricting the analysis to a single well-connected clade (**Indo-European**, mapped to calibrated Bayesian divergence times in `indoeuropean-C.tre`) restores topological stability (`TSI = 0.0288 > Γ = 0.0104`, `10` components), where prior `SPC1` no longer predicts MHG adoption.
+This repository audits two main studies in the **Seshat "Big Gods" debate** using `pytstability` topological routing and continuous space-time controls:
+
+1. **Primary Replication — Whitehouse et al. (2023):** Evaluates whether social complexity (`SPC1`) precedes binary Moralizing High Gods (`MHG`) across 30 regions (*N* = 656 transitions), building on Whitehouse et al. (2019) and Beheim et al. (2021).
+2. **Follow-Up Audit — Turchin et al. (2022):** Evaluates whether external material drivers—specifically warfare (`MilTech`, `Cavalry`) and agriculture (`Agri`)—drive continuous Moralizing Supernatural Punishment (`MSP`) across 35 regions (*N* = 656 transitions).
+
+Rather than modeling transitions as uniform 100-year steps across a single tree, the reanalysis tests what happens when we account for:
+* Network fragmentation across unrelated language families (`TSI` vs. Dynamic Danger Horizon `Γ`),
+* Continuous geographic and within-family patristic kernels (`exp(-d/1000 km) * exp(-|Δt|/500 yr)`),
+* Actual elapsed sampling intervals (`Delta_T = Time_next - Time`), since consecutive approved rows often span 200–500+ years, and
+* Secular calendar-time trends (`Time_z`) plus 300-year cumulative predictor exposure (`[t - 200, t]`), with NGA-clustered standard errors.
+
+**Singleton-Insulated GP-GLMM:** As a final step, to verify that excluding disconnected singletons does not drive these results, I modified [a Gaussian Process Mixed-Effects architecture](https://github.com/lingdoc/constraints-endure-linguistics) (via `GPBoost`, without tree-boosting) to re-estimate the full *N* = 656 dataset, assigning each singleton micro-family/isolate an independent random-effect track alongside NGA random effects and the continuous 3D space-time exponential GP kernel.
+
+---
+
+## Unified Findings Across Both Studies
+
+* **1. Global Tree Fragmentation & Zero-Inflation (`TSI = 0.0030 < Γ = 0.0174`):** Mapping dispersed Seshat regions onto a global (Glottolog) phylogeny fractures the sample into **89 disconnected lineage components**, falling below the stability threshold. Restricting the discrete `Phylogeny` term to contemporaneous century slices (`Time == t1`) yields **69.2% exact zeros** in Whitehouse et al. (2023) and **75.3% exact zeros** in Turchin et al. (2022; where `Space` and `Phylogeny` were dropped from the final bootstrap models).
+* **2. Asymmetric Diffusion & No Reverse Causality:** Moralizing religion never predicts future complexity (`MHG -> SPC1`, *p* = 0.199; `MSP -> SPC1`, *p* = 0.140). Globally, binary `MHG` spreads horizontally across neighboring regions (`Space_Kernel`, *p* = 0.003), whereas `SPC1` rises over historical time (`Time_z`, *p* = 0.001–0.017) conditioned by linguistic lineage (`SPC1_Phylo_Kernel`, *p* = 0.034).
+* **3. Multi-Century Complexity (`SPC1_roll300`) Is Rescued Across Connected Clades:** While single-century snapshots (`SPC1(t)`) are null within individual clades, pooling all connected clades passing `TSI > Γ` (*N* = 367 transitions in 2023; *N* = 423 in 2022) and measuring **300-year rolling complexity** (`SPC1_roll300`) recovers a modest positive effect on both binary `MHG` (*p* = 0.041, preserved under L2 penalization) and continuous `MSP` (*p* = 0.021), alongside stronger secular time trends (`Time_z`, *p* = 0.005) and elapsed interval length (`Delta_T`, *p* = 0.006–0.041).
+* **4. Material Sub-Drivers in Turchin et al. (2022) Are Null Under Clade Routing:** Once re-estimated within connected `TSI > Γ` clades with NGA-clustered standard errors and continuous temporal controls, none of the 2022 material variables—neither single-century nor 300-year rolling **military technology** (*p* = 0.283), **cavalry** (*p* = 0.405), **agriculture** (*p* = 0.779), nor **pastoralism** (*p* = 0.835)—significantly predict future `MSP`.
+* **5. Elapsed Sampling Intervals (`Delta_T`) & Singleton-Insulated GP-GLMM (*N* = 656):** Although Seshat is structured on a 100-year grid, filtering out rows with missing religious data (`MSP_approv != 1`) leaves consecutive rows within an NGA separated by **200–500+ years** (`Delta_T = Time_next - Time`), giving transitions longer cumulative exposure windows. Re-estimating the full *N* = 656 dataset with a Gaussian Process Mixed-Effects model (via `GPBoost`, without tree-boosting) that insulates singleton lineages on independent random-effect tracks alongside a continuous 3D space-time exponential GP kernel confirms that excluding singletons does not drive the current conclusions: `SPC1_roll300` becomes non-significant for both binary `MHG` (*p* = 0.577) and continuous `logMSP` (*p* = 0.101), leaving `Delta_T_z` (*p* < 0.001) as the strongest time-varying predictor (while only `Cavalry_roll300`, *p* = 0.003, remains significant globally among the 2022 material drivers).
 
 ---
 
 ## Summary Diagnostics
 
-| Audit / Model Specification | Sample Size | Structural Representation | Spatial Comp (`1,000 km`) | Struct Comp | `TSI` | Horizon (`Γ`) | Status / Verdict |
-| :--- | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
-| **Whitehouse 2019 (`ImpDatRepl`)** | 285 pols / 413 obs | Seshat Categorical | 29 | 77 | `0.0277` | `0.0141` | `1.97× Γ` (Fragile) |
-| **Beheim 2021 (Direct MHG)** | 191 pols / 527 obs | Seshat Categorical | 28 | 20 | **`0.0782`** | `0.0140` | `5.58× Γ` (Robust on coarse labels) |
-| **Whitehouse 2023 (`1Anlz_MHG`)** | 285 pols / 656 pairs | Seshat Categorical | 26 | 56 | `0.0277` | `0.0131` | `2.12× Γ`; `69.2%` zero `Phylogeny` (`coef = 23.52`) |
-| **Whitehouse 2023 (Global Glottolog)** | 292 polities | **Glottolog `Family_ID` Tree** | 26 | **89** | **`0.0030`** | `0.0174` | **`ALERT`** (`0.17× Γ`); Patristic `Phylo` `p = 0.385`, `Space` `p = 0.002` |
-| **Beheim 2021 (Global Glottolog)** | 287 polities | **Glottolog `Family_ID` Tree** | 30 | **102** | **`0.0030`** | `0.0178` | **`ALERT`** (`0.17× Γ`); Global tree fragmentation |
-| **Indo-European Clade Subset** | 71 polities | **Bayesian `indoeuropean-C.tre`** | 12 | **10** | **`0.0288`** | `0.0104` | **`PASS`** (`2.78× Γ`); `SPC1` `p = 0.300`, `Phylo` `p = 0.385–0.642` |
-
-![Topological Stability Comparison](figures/tsi_exact_2023_retake_comparison.png)
+* **Global Glottolog Tree (2022 & 2023 Samples):** *n* = 292 polities, 89 structural components, `TSI = 0.0030` vs. `Γ = 0.0174` (**FAIL / Alert**).
+* **Connected Clades (`N >= 5` Polities):** All 8 major families pass `TSI > Γ`, led by Sino-Tibetan (`0.3626`), Afro-Asiatic (`0.0599`), Austronesian (`0.0398`), and Indo-European (`0.0227`).
+* **Primary Analysis — 2023 Multi-Clade Routed Logit (*N* = 367):** `SPC1_roll300` *p* = 0.041, `Delta_T` *p* = 0.041, `Time_z` *p* = 0.005, `MHG -> SPC1` *p* = 0.199.
+* **Follow-Up Analysis — 2022 Multi-Clade Routed OLS (*N* = 423):** `SPC1_roll300` *p* = 0.021, `Delta_T` *p* = 0.006, `MilTech_roll300` *p* = 0.283, `Cavalry_roll300` *p* = 0.405, `Agri_roll300` *p* = 0.779, `MSP -> SPC1` *p* = 0.140.
+* **Full-Sample Singleton-Insulated GPBoost (N = 656):** 2023 `MHG` (`SPC1_roll300` *p* = 0.577, `Delta_T_z` *p* = 0.0005); 2022 `logMSP` (`SPC1_roll300` *p* = 0.101, `Delta_T_z` *p* < 0.001, `Cavalry_roll300` *p* = 0.003, `MilTech_roll300` *p* = 0.312, `Agri_roll300` *p* = 0.076, `Pastor_roll300` *p* = 0.996).
 
 ---
 
-## Repository Contents & Usage
+## Repository Structure & Usage
 
-* `data/` — Local copies of Seshat `.Rdata`/`.csv` tables, `Glottolog_Languages.csv`, and `indoeuropean-C.tre`.
-* `01_run_tsi_audit.py` — Runs `pytstability` on the global Glottolog tree (`n = 292`) and calibrated Indo-European tree (`n = 71`), writing `results/global_tree_audit_summary.csv`.
-* `02_plot_results.py` — Generates `figures/tsi_exact_2023_retake_comparison.png`.
-* `03_sensitivity_reanalysis.py` — Runs the NGA-clustered forward logit (`SPC1 -> MHG(t+1)`) and symmetric reverse OLS (`MHG -> SPC1(t+1)`) with continuous spatial and patristic tree kernels (`N = 656`), writing `results/regression_replication_summary.csv` and `results/reverse_spc1_spatial_summary.csv`.
+* `data/` — local copies of the Seshat 2019/2021/2023 tables, `Glottolog_Languages.csv`, and `indoeuropean-C.tre`.
+* `data/turchin_2022/` - local copies of the Turchin (2022) tables (`MSP_TableData.Rdata`, `PolsVars.Rdata`)
+* `01_run_tsi_audit.py` — Runs `pytstability` across global and clade-level trees.
+* `02_plot_results.py` — Generates topological stability comparison plots in `figures/`.
+* `03_sensitivity_reanalysis.py` — Re-analyzes Whitehouse et al. (2023) across global and `TSI > Γ` routed clades (*N* = 367) with MLE and L2-penalized logits.
+* `04_audit_turchin_2022.py` — Audits Turchin et al. (2022) zero-inflation, clade `TSI`, and 300-year rolling multi-driver models (*N* = 423).
+* `05_gpboost_singleton_routing.py` — Re-estimates the full *N* = 656 transition dataset (2023 binary `MHG`, 2022 continuous `logMSP`, and reverse `SPC1`) using a GP-GLMM to insulate singleton lineages on independent random-effect tracks alongside a continuous 3D space-time exponential GP kernel, saving results to `results/gpboost_singleton_reanalysis.csv`.
 
 ```bash
 python 01_run_tsi_audit.py
 python 02_plot_results.py
 python 03_sensitivity_reanalysis.py
+python 04_audit_turchin_2022.py
+python 05_gpboost_singleton_routing.py
+
 ```
 
-## Data Attribution
+## Attribution
 
-* Seshat historical datasets from Whitehouse et al. ([2019](https://github.com/pesavage/moralizing-gods), [2023](https://osf.io/dgmf5)) and Beheim et al. ([2021](https://github.com/babeheim/moralizing-gods-reanalysis)).
+* Seshat historical datasets from Whitehouse et al. ([2019](https://github.com/pesavage/moralizing-gods), [2023](https://osf.io/dgmf5)), Beheim et al. ([2021](https://github.com/babeheim/moralizing-gods-reanalysis)), and Turchin et al. ([2022](https://doi.org/10.1080/2153599X.2022.2065345)).
 * Glottolog taxonomy (`Glottolog_Languages.csv`) and calibrated Bayesian Indo-European phylogeny (`indoeuropean-C.tre`) from [Blasi et al. (2019)](https://github.com/IVS-UZH/response2TU) / [Glottolog](https://glottolog.org/).
