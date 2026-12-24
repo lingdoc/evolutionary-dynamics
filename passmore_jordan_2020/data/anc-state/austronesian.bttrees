@@ -1,0 +1,183 @@
+#NEXUS
+[R-package APE, Wed Aug  9 14:03:45 2017]
+
+BEGIN TAXA;
+	DIMENSIONS NTAX = 85;
+	TAXLABELS
+		CiuliAtayal
+		Puyuma
+		CentralAmis
+		Paiwan
+		Bajo
+		Hanunoo
+		TagbanwaAborlan_D
+		Cebuano
+		AklanonBisayan
+		WBukidnonManobo
+		SubanunSindangan
+		KoronadalBlaan
+		KankanayNorthern
+		IfugaoBatad
+		KalingaGuinaangLubuagan_D
+		Yami
+		MerinaMalagasy
+		Makassar
+		TaeSToraja
+		Palauan
+		Chamorro
+		Waropen
+		Lakalai
+		Bwaidoga
+		Molima
+		Dobuan
+		Suau
+		Kilivila
+		Mekeo
+		Motu
+		Wogeo
+		Manam
+		SyeErromangan
+		TannaSouthwest
+		Mota
+		Nahavaq
+		Dehu
+		Rotuman
+		Niue
+		Tongan
+		Samoan
+		Tokelau
+		Tuvalu
+		RapanuiEasterIsland
+		Marquesan
+		Mangareva
+		Tuamotu
+		Rarotongan
+		Penrhyn
+		Maori
+		Hawaiian
+		TahitianModern
+		Kapingamarangi
+		Luangiua
+		Tikopia
+		Rennellese
+		Futuna
+		FijianBau
+		Kiribati
+		Marshallese
+		MarshalleseE_D
+		SaipanCarolinian
+		Mortlockese
+		Woleaian
+		ChuukeseAKATrukese
+		Woleai
+		Ponapean
+		Kusaie
+		Saa
+		Lau
+		Kwaio
+		VaghuaChoiseul
+		Simbo
+		Vitu
+		Selaru
+		RotiTermanu_D
+		Kodi
+		Iban
+		Melayu
+		Minangkabau
+		OldJavanese
+		TobaBatak
+		Moken
+		PhanRangChamEasternCham
+		Bunun
+	;
+END;
+BEGIN TREES;
+	TRANSLATE
+		1	CiuliAtayal,
+		2	Puyuma,
+		3	CentralAmis,
+		4	Paiwan,
+		5	Bajo,
+		6	Hanunoo,
+		7	TagbanwaAborlan_D,
+		8	Cebuano,
+		9	AklanonBisayan,
+		10	WBukidnonManobo,
+		11	SubanunSindangan,
+		12	KoronadalBlaan,
+		13	KankanayNorthern,
+		14	IfugaoBatad,
+		15	KalingaGuinaangLubuagan_D,
+		16	Yami,
+		17	MerinaMalagasy,
+		18	Makassar,
+		19	TaeSToraja,
+		20	Palauan,
+		21	Chamorro,
+		22	Waropen,
+		23	Lakalai,
+		24	Bwaidoga,
+		25	Molima,
+		26	Dobuan,
+		27	Suau,
+		28	Kilivila,
+		29	Mekeo,
+		30	Motu,
+		31	Wogeo,
+		32	Manam,
+		33	SyeErromangan,
+		34	TannaSouthwest,
+		35	Mota,
+		36	Nahavaq,
+		37	Dehu,
+		38	Rotuman,
+		39	Niue,
+		40	Tongan,
+		41	Samoan,
+		42	Tokelau,
+		43	Tuvalu,
+		44	RapanuiEasterIsland,
+		45	Marquesan,
+		46	Mangareva,
+		47	Tuamotu,
+		48	Rarotongan,
+		49	Penrhyn,
+		50	Maori,
+		51	Hawaiian,
+		52	TahitianModern,
+		53	Kapingamarangi,
+		54	Luangiua,
+		55	Tikopia,
+		56	Rennellese,
+		57	Futuna,
+		58	FijianBau,
+		59	Kiribati,
+		60	Marshallese,
+		61	MarshalleseE_D,
+		62	SaipanCarolinian,
+		63	Mortlockese,
+		64	Woleaian,
+		65	ChuukeseAKATrukese,
+		66	Woleai,
+		67	Ponapean,
+		68	Kusaie,
+		69	Saa,
+		70	Lau,
+		71	Kwaio,
+		72	VaghuaChoiseul,
+		73	Simbo,
+		74	Vitu,
+		75	Selaru,
+		76	RotiTermanu_D,
+		77	Kodi,
+		78	Iban,
+		79	Melayu,
+		80	Minangkabau,
+		81	OldJavanese,
+		82	TobaBatak,
+		83	Moken,
+		84	PhanRangChamEasternCham,
+		85	Bunun
+	;
+	TREE * tree.30200000.305376.833471 = [&R] ((1:0.05355415,((2:0.04141913,3:0.04141913):0.00729071,(4:0.04799372,((5:0.03298533,((((6:0.01701268,7:0.01701268):0.00119166,(8:0.00886656,9:0.00886656):0.00933778):0.00402593,((10:0.01784835,11:0.01784835):0.0017221,12:0.01957045):0.00265982):0.00291815,(((13:0.01044892,14:0.01044892):0.00234476,15:0.01279368):0.00932584,16:0.02211954):0.00302888):0.00783691):0.00795132,(17:0.04036797,(((18:0.01711033,19:0.01711033):0.02267978,(20:0.03954491,(21:0.03903039,(((22:0.03694591,((23:0.03510693,(((((24:0.01872971,(25:0.00925548,26:0.00925548):0.00947423):0.00548503,27:0.02421475):0.0028603,28:0.02707504):0.00194824,(29:0.02083857,30:0.02083857):0.00818471):0.00544782,(31:0.0217527,32:0.0217527):0.0127184):0.00063583):0.00089307,(((((33:0.0224875,34:0.0224875):0.00737074,(35:0.02360738,36:0.0236074):0.00625086):0.00458856,37:0.0344468):0.00063371,(((38:0.02523054,((((39:0.010554,(40:0.00642278,41:0.00642278):0.00413122):0.00240253,(((42:0.01,43:0.01):0.00257412,((44:0.01073447,(45:0.0077972,46:0.0077972):0.00293726):0.00076553,(47:0.01050332,(48:0.00933537,(49:0.00834635,((50:0.00671775,51:0.00671775):0.00038707,52:0.00710482):0.00124153):0.00098902):0.00116795):0.00099668):0.00107412):0.00021097,((53:0.00505336,54:0.00505336):0.002617,55:0.00767036):0.00511473):0.00017144):0.00024764,56:0.01320417):0.00151751,57:0.01472169):0.01050886):0.00354417,58:0.02877471):0.00471854,(59:0.022,(((60:0.01215706,61:0.01215706):0.00189437,((((62:0.00172366,63:0.00172366):0.00072192,(64:0.0016747,65:0.0016747):0.00077088):0.00194663,66:0.00439221):0.00685298,67:0.01124519):0.00280624):0.00364788,68:0.01769931):0.00430069):0.01149326):0.00158725):0.00066812,((69:0.01566504,(70:0.01066277,71:0.01066277):0.00500227):0.01938826,((72:0.0283033,73:0.0283033):0.00640488,74:0.03470818):0.00034513):0.00069532):0.00025138):0.00094591):0.00104389,(75:0.03353094,76:0.03353093):0.00445887):0.00041043,77:0.03840022):0.00063016):0.00051451):0.0002452):0.00032017,((((78:0.01036649,(79:0.00774677,80:0.00774677):0.00261972):0.00795013,81:0.01131662):0.00579892,82:0.02411554):0.00588447,(83:0.02774717,84:0.02774717):0.00225283):0.01011028):0.00025769):0.00056868):0.00705708):0.00071612):0.0048443):0.00134036,85:0.0548945);
+END;
