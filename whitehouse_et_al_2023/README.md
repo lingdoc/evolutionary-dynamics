@@ -2,7 +2,7 @@
 
 * **Scope:** Global & Multi-Clade Historical Polities (*n* = 292 global polities across 30–35 Natural Geographic Areas)
 * **Primary Target Study:** Whitehouse et al. (2023), *Testing the Big Gods hypothesis with global historical data: a review and 'retake'*, *Religion, Brain & Behavior* ([DOI: 10.1080/2153599X.2022.2074085](https://doi.org/10.1080/2153599X.2022.2074085))
-* **Follow-Up Multi-Driver Study:** Turchin et al. (2022), *Explaining the rise of moralizing religions*, *Religion, Brain & Behavior* ([DOI](https://doi.org/10.1080/2153599X.2022.2065345))
+* **Follow-Up Multi-Driver Study:** Turchin et al. (2022), *Explaining the rise of moralizing religions*, *Religion, Brain & Behavior* ([DOI: 10.1080/2153599X.2022.2065345](https://doi.org/10.1080/2153599X.2022.2065345))
 * **Prior Debate Studies:** Whitehouse et al. (2019), *Complex societies precede moralizing gods throughout world history*, *Nature* ([DOI: 10.1038/s41586-019-1043-4](https://doi.org/10.1038/s41586-019-1043-4)); Beheim et al. (2021), *Treatment of missing data determined conclusions regarding moralizing gods*, *Nature* ([DOI: 10.1038/s41586-021-03655-4](https://doi.org/10.1038/s41586-021-03655-4))
 
 ---
