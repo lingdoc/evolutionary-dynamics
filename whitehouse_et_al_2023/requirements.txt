@@ -3,4 +3,5 @@ numpy>=1.24.0
 pandas>=2.0.0
 pyreadr>=0.5.0
 statsmodels>=0.14.0
+gpboost  # Optional: required only for 05_gpglmm_routing.py (can install via: pip install --no-deps gpboost)
 git+https://github.com/lingdoc/pytstability.git
