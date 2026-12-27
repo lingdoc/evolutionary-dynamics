@@ -9,7 +9,7 @@
 ## Key Findings
 
 1. **Above the Danger Horizon, Without Global Graph Collapse (`pytstability`):**
-   * Matching exact tip labels (`Name_on_tree_tip`: `85/85` AN, `69/69` BT, `22/22` UA) places all three macro-families and the combined 3-family forest above `Γ` (`15.5×` to `75.1× Γ` within families; **`4.04× Γ`** pooled at `TSI = 0.0290`). Unlike the global Seshat Glottolog supertree (`TSI = 0.0030`, `0.17× Γ`), Passmore & Jordan's null verdict is not caused by catastrophic topological collapse.
+   * Matching exact tip labels (`Name_on_tree_tip`: `85/85` AN, `69/69` BT, `22/22` UA) places all three macro-families and the combined 3-family forest above `Γ` (`15.5×` to `75.1× Γ` within families; **`4.04× Γ`** pooled at `TSI = 0.0290`). Passmore & Jordan's null verdict is not caused by topological instability.
 2. **Testability & Clade-Size Bottlenecks Shrink 34 Rows to 11 Three-Way Tests:**
    * Across all **34 rows** in `results/co-evolutionary/table-1.csv`, **29** are evaluated in Austronesian (`16` with `BF ≥ 2`, `11` with `BF ≥ 5`), **21** in Bantu (`4` with `BF ≥ 2`, `2` with `BF ≥ 5`), and **12** in Uto-Aztecan (`2` with `BF ≥ 2`, `2` with `BF ≥ 5`).
    * Only **11 of 34 rows** (5 Hawaiian, 6 Iroquois) are testable across all three families simultaneously because Crow, Eskimo, and Omaha terminologies are missing from one or two macro-families.
