@@ -1,0 +1,251 @@
+Glottocode,Name,Family,Latitude,Longitude,EA_Soc_ID,EA_Society,EA027,Para_Neq_Cross_Num,Para_Neq_Cross_Den,KB_Para_Neq_Cross_Prop,KB_Para_Neq_Cross_Bin,KB_Sib_Eq_Para,KB_Sib_Eq_Cross,Norm_Matrilineal,Norm_Patrilineal,Norm_Unilineal,Norm_Bilateral,Norm_Matrilocal,Norm_Patrilocal,Norm_Neolocal,Norm_CrossCousin_Perm,Norm_NoFirstCousin,Tip_Bouckaert2026,GLED_TreeFile,Tip_GLED
+amha1245,Amharic,Afro-Asiatic,11.708182,39.543456,Ca7,Amhara,Eskimo,12,12,1.0,1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,amha1245_Amharic_Afro-Asiatic,afroasiatic.tree,Amharic_amha1245
+haus1257,Hausa,Afro-Asiatic,11.1513,8.7804,Cb26,Zazzagawa Hausa,Iroquois,0,12,0.0,0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,haus1257_Hausa_Afro-Asiatic,afroasiatic.tree,Hausa_haus1257
+gros1243,Gros Ventre,Algic,48.4834,-108.738,Ne1,Gros Ventre,Hawaiian,4,8,0.5,1,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,,,
+kick1244,Kickapoo,Algic,41.655145,-89.03034,Nf15,Kickapoo,Omaha,8,8,1.0,1,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,kick1244_Kickapoo_Algic,algic.tree,Kickapoo_kick1244
+meno1252,Menominee,Algic,44.9794,-88.6395,Nf9,Menominee,Omaha,8,8,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,meno1252_Menominee_Algic,algic.tree,Menominee_meno1252
+mesk1242,Meskwaki,Algic,44.0,-89.0,Nf7,Fox,Omaha,8,8,1.0,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,mesk1242_Meskwaki_Algic,algic.tree,Meskwaki_mesk1242
+miam1252,Miami,Algic,40.0,-90.0,Nf4,Myaamia,Omaha,8,8,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,,algic.tree,Miami_miam1252
+mikm1235,Mi'kmaq,Algic,45.9941,-65.5766,Na41,Mi'kmaq,Hawaiian,5,8,0.625,1,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,mikm1235_Mikmaq_Algic,algic.tree,Mikmaq_mikm1235
+otta1242,Ottawa,Algic,44.5988,-83.226,Na40,Ottawa,Iroquois,8,8,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,,,,,,otta1242_Ottawa_Algic,algic.tree,Ottawa_otta1242
+plai1258,Plains Cree,Algic,51.2437,-110.463,Ne19,Plains Cree,Iroquois,8,8,1.0,1,1.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,plai1258_PlainsCree_Algic,algic.tree,PlainsCree_plai1258
+shaw1249,Shawnee,Algic,40.0,-83.0,Nf13,Shawnee,Omaha,8,8,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,shaw1249_Shawnee_Algic,,
+wiyo1248,Wiyot,Algic,39.2492,-122.952,Nb36,Wiyot,Eskimo,0,12,0.0,0,,,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,,algic.tree,Wiyot_wiyo1248
+yuro1248,Yurok,Algic,41.3262,-123.824,Nb4,Yurok,Hawaiian,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,,algic.tree,Yurok_yuro1248
+wapi1253,Wapishana,Arawakan,2.58744,-59.8021,Sc5,Wapishana,Iroquois,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,wapi1253_Wapishana_Arawakan,arawakan.tree,Wapishana_wapi1253
+wayu1243,Wayuu,Arawakan,11.395566,-72.199791,Sb6,Wayuu,Crow,0,12,0.0,0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,wayu1243_Wayuu_Arawakan,arawakan.tree,Wayuu_wayu1243
+bena1262,Bena (Tanzania),Atlantic-Congo,-9.26671,35.0364,Ad11,Bena,Iroquois,10,10,1.0,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,bena1262_Bena(Tanzania)_Atlantic-Congo,,
+bila1255,Bila,Atlantic-Congo,1.16839,28.7626,Ae30,Bira,Missing data,12,12,1.0,1,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,,,bila1255_Bila_Atlantic-Congo,,
+buku1249,Bukusu,Atlantic-Congo,0.68043,34.7719,Ad41,Vugusu,Descriptive,0,12,0.0,0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,buku1249_Bukusu_Atlantic-Congo,,
+bush1247,Bushoong,Atlantic-Congo,-4.69463,21.4556,Ac4,Kuba,Hawaiian,0,12,0.0,0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,bush1247_Bushoong_Atlantic-Congo,,
+chok1245,Chokwe,Atlantic-Congo,-9.66082,21.3992,Ac12,Chokwe,Iroquois,12,12,1.0,1,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,chok1245_Chokwe_Atlantic-Congo,,
+ding1239,Ding,Atlantic-Congo,-4.44304,19.3881,Ac22,Dzing,Iroquois,0,12,0.0,0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,ding1239_Ding_Atlantic-Congo,,
+dual1243,Duala,Atlantic-Congo,4.10208,9.61877,Ae12,Duala,Iroquois,3,9,0.3333333333333333,0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,,,dual1243_Duala_Atlantic-Congo,,
+fang1246,Fang (Equatorial Guinea),Atlantic-Congo,1.723965,11.61454,Ae3,Fang,Omaha,0,12,0.0,0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,fang1246_Fang(EquatorialGuinea)_Atlantic-Congo,,
+fipa1238,Fipa,Atlantic-Congo,-7.88963,31.3442,Ad19,Fipa,Iroquois,6,6,1.0,1,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,fipa1238_Fipa_Atlantic-Congo,,
+gand1255,Ganda,Atlantic-Congo,0.66884,32.15153,Ad7,Ganda,Iroquois,0,3,0.0,0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,gand1255_Ganda_Atlantic-Congo,,
+giry1241,Giryama,Atlantic-Congo,-3.30638,39.6648,Ad32,Giriama,Sudanese,9,9,1.0,1,0.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,giry1241_Giryama_Atlantic-Congo,,
+gogo1263,Gogo,Atlantic-Congo,-6.35951,35.4807,Ad24,Gogo,Iroquois,0,6,0.0,0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,gogo1263_Gogo_Atlantic-Congo,,
+haaa1252,Ha,Atlantic-Congo,-3.77873,30.4894,Ae14,Ha,Iroquois,12,12,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,haaa1252_Ha_Atlantic-Congo,,
+haya1250,Haya,Atlantic-Congo,-1.70878,31.4846,Ad42,Haya,Omaha,12,12,1.0,1,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,haya1250_Haya_Atlantic-Congo,,
+hehe1240,Hehe,Atlantic-Congo,-7.71572,35.7255,Ad8,Hehe,Iroquois,10,10,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,hehe1240_Hehe_Atlantic-Congo,,
+here1253,Herero,Atlantic-Congo,-21.0231,20.5655,Ab1,Herero,Iroquois,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,here1253_Herero_Atlantic-Congo,,
+kagu1239,Kagulu,Atlantic-Congo,-6.38204,37.0534,Ad50,Kaguru,Iroquois,0,6,0.0,0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,kagu1239_Kagulu_Atlantic-Congo,,
+kaon1241,Kaonde,Atlantic-Congo,-12.4129,25.7646,Ac32,Kaonde,Iroquois,0,8,0.0,0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,kaon1241_Kaonde_Atlantic-Congo,,
+kiku1240,Kikuyu,Atlantic-Congo,-0.29005,36.719,Ad4,Kikuyu,Omaha,12,12,1.0,1,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,kiku1240_Kikuyu_Atlantic-Congo,,
+lamb1271,Lamba,Atlantic-Congo,-12.3366,27.9026,Ac5,Lamba,Iroquois,12,12,1.0,1,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,lamb1271_Lamba_Atlantic-Congo,,
+lozi1239,Lozi,Atlantic-Congo,-17.7052,24.7398,Ab3,Lozi,Hawaiian,0,10,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,lozi1239_Lozi_Atlantic-Congo,,
+lugu1238,Luguru,Atlantic-Congo,-6.86828,37.5557,Ad14,Luguru,Crow,12,12,1.0,1,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,lugu1238_Luguru_Atlantic-Congo,,
+lund1266,Lunda,Atlantic-Congo,-11.1793,23.8662,Ac6,Ndembu,Iroquois,10,10,1.0,1,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,lund1266_Lunda_Atlantic-Congo,,
+luva1239,Luvale,Atlantic-Congo,-13.5382,22.2924,Ac11,Luvale,Iroquois,10,10,1.0,1,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,luva1239_Luvale_Atlantic-Congo,,
+mako1251,Makonde,Atlantic-Congo,-10.9906,39.5133,Ac41,Makonde,Iroquois,0,12,0.0,0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,mako1251_Makonde_Atlantic-Congo,,
+masa1299,Masaaba,Atlantic-Congo,1.05906,34.2829,Ad9,Gisu,Hawaiian,6,12,0.5,1,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,masa1299_Masaaba_Atlantic-Congo,,
+mbal1257,Mbala,Atlantic-Congo,-5.11888,18.041,Ac15,Mbala,Iroquois,0,12,0.0,0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,mbal1257_Mbala_Atlantic-Congo,,
+mpuo1241,Mbuun,Atlantic-Congo,-5.21134,19.4269,Ac21,Bunda,Iroquois,0,12,0.0,0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,mpuo1241_Mbuun_Atlantic-Congo,,
+ngul1246,Ngulu,Atlantic-Congo,-5.79734,37.6823,Ad51,Ngulu,Iroquois,0,12,0.0,0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,ngul1246_Ngulu_Atlantic-Congo,,
+nucl1417,Igbo,Atlantic-Congo,4.62705,7.23441,Af10,Igbo,Omaha,6,6,1.0,1,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,nucl1417_Igbo_Atlantic-Congo,,
+nyor1246,Nyoro,Atlantic-Congo,0.95294,31.3493,Ad2,Nyoro,Omaha,12,12,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,nyor1246_Nyoro_Atlantic-Congo,,
+phen1239,Phende,Atlantic-Congo,-5.64735,19.8275,Ac2,Pende,Crow,0,12,0.0,0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,phen1239_Phende_Atlantic-Congo,,
+rund1242,Rundi,Atlantic-Congo,-2.94,29.97,Ae8,Rundi,Iroquois,12,12,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,rund1242_Rundi_Atlantic-Congo,,
+sang1330,Sangu (Tanzania),Atlantic-Congo,-8.4,33.9,Ad23,Sangu,Iroquois,10,10,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,sang1330_Sangu(Tanzania)_Atlantic-Congo,,
+soga1242,Soga,Atlantic-Congo,0.40456,33.3942,Ad46,Soga,Omaha,0,12,0.0,0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,soga1242_Soga_Atlantic-Congo,,
+song1299,Nsong,Atlantic-Congo,-4.55057,18.4978,Ac25,Songo,Iroquois,0,12,0.0,0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,song1299_Nsong_Atlantic-Congo,,
+song1300,Songoora,Atlantic-Congo,-2.21871,26.3477,Ae11,Songola,Hawaiian,0,4,0.0,0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,song1300_Songoora_Atlantic-Congo,,
+suku1259,Suku,Atlantic-Congo,-5.76495,17.7736,Ac17,Suku,Iroquois,0,12,0.0,0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,suku1259_Suku_Atlantic-Congo,,
+tivv1240,Tiv,Atlantic-Congo,6.88039,9.26287,Ah3,Tiv,Hawaiian,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,tivv1240_Tiv_Atlantic-Congo,,
+tson1249,Tsonga,Atlantic-Congo,-23.5754,31.8105,Ab4,Tsonga,Omaha,6,6,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,tson1249_Tsonga_Atlantic-Congo,,
+yaka1269,Yaka-Pelende-Lonzo,Atlantic-Congo,-6.93964,16.9965,Ac20,Yaka,Iroquois,9,12,0.75,1,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,,,yaka1269_Yaka-Pelende-Lonzo_Atlantic-Congo,,
+zulu1248,Zulu,Atlantic-Congo,-28.9,30.2,Ab12,Zulu,Iroquois,12,12,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,zulu1248_Zulu_Atlantic-Congo,,
+akla1241,Aklanon,Austronesian,11.5543,122.354,Ia18,Bisayan,Hawaiian,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,akla1241_Aklanon_Austronesian,,
+bali1278,Balinese,Austronesian,-8.35714,115.075,Ib3,Balinese,Hawaiian,0,12,0.0,0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,bali1278_Balinese_Austronesian,,
+bunu1267,Bunun,Austronesian,23.4116,121.025,Ia10,Bunun,Hawaiian,6,6,1.0,1,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,bunu1267_Bunun_Austronesian,,
+cebu1242,Cebuano,Austronesian,8.38799,124.367,Ia12,Sugbuanon,Eskimo,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,cebu1242_Cebuano_Austronesian,,
+cham1312,Chamorro,Austronesian,13.438011,144.74474,If8,Chamorro,Eskimo,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,cham1312_Chamorro_Austronesian,,
+chuu1238,Chuukese,Austronesian,7.346993,151.598607,If2,Trukese,Crow,0,8,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,chuu1238_Chuukese_Austronesian,,
+dobu1241,Dobu,Austronesian,-9.63239,150.825,Ig5,Dobuans,Iroquois,0,6,0.0,0,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,dobu1241_Dobu_Austronesian,,
+east2447,East Futuna,Austronesian,-14.278717,-178.137222,Ii8,Futunans,Hawaiian,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,east2447_EastFutuna_Austronesian,,
+hanu1241,Hanunoo,Austronesian,12.4159,121.221,Ia5,Hanunoo,Eskimo,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,hanu1241_Hanunoo_Austronesian,,
+hawa1245,Hawaiian,Austronesian,19.6297,-155.43,Ij6,Hawaiians,Hawaiian,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,hawa1245_Hawaiian_Austronesian,,
+iban1264,Iban,Austronesian,2.09041,112.934,Ib1,Iban,Eskimo,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,iban1264_Iban_Austronesian,,
+java1254,Javanese,Austronesian,-7.001,109.287,Ib2,Javanese,Eskimo,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,java1254_Javanese_Austronesian,,
+kapi1249,Kapingamarangi,Austronesian,1.039166,154.797223,Ii7,Kapingamarangi,Hawaiian,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,kapi1249_Kapingamarangi_Austronesian,,
+kili1267,Kilivila,Austronesian,-8.72574,151.072,Ig2,Trobriands,Crow,2,2,1.0,1,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,kili1267_Kilivila_Austronesian,,
+kosr1238,Kosraean,Austronesian,5.31,162.98,If11,Kosraeans,Hawaiian,2,8,0.25,0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,kosr1238_Kosraean_Austronesian,,
+kwai1243,Kwaio,Austronesian,-8.93744,160.965,Ig18,Kwaio,Hawaiian,0,8,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,kwai1243_Kwaio_Austronesian,,
+laua1243,Lauan,Austronesian,-18.2131,-178.785,Ih4,Lau,Iroquois,12,12,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,laua1243_Lauan_Austronesian,,
+lubu1243,Lubuagan Kalinga,Austronesian,17.3879,121.0365,Ia16,Kalinga,Eskimo,0,8,0.0,0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,lubu1243_LubuaganKalinga_Austronesian,,
+mala1479,Colloquial Malay,Austronesian,1.85856,103.0,Ej8,Malays,Hawaiian,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,mala1479_ColloquialMalay_Austronesian,,
+mana1295,Manam,Austronesian,-4.07921,145.033,Ie29,Manam,Hawaiian,0,8,0.0,0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,mana1295_Manam_Austronesian,,
+mang1401,Mangareva,Austronesian,-23.1095,-134.97,Ij7,Mangarevans,Hawaiian,0,10,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,mang1401_Mangareva_Austronesian,,
+maor1246,Māori,Austronesian,-38.2881,176.541,Ij2,Māori,Hawaiian,2,8,0.25,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,maor1246_Maori_Austronesian,,
+mort1237,Mortlockese,Austronesian,5.50735,153.710778,If10,Nomoians,Crow,0,12,0.0,0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,mort1237_Mortlockese_Austronesian,,
+motu1246,Motu,Austronesian,-9.67492,147.424,Ie10,Motu,Hawaiian,0,8,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,motu1246_Motu_Austronesian,,
+naka1262,Nakanai,Austronesian,-5.59931,150.888,Ig7,Lakalai,Iroquois,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,naka1262_Nakanai_Austronesian,,
+niue1239,Niuean,Austronesian,-19.06,-169.86,Ii9,Niueans,Hawaiian,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,niue1239_Niuean_Austronesian,,
+nort2845,North Marquesan,Austronesian,-8.89412,-140.108,Ij3,Marquesans,Hawaiian,0,10,0.0,0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,nort2845_NorthMarquesan_Austronesian,,
+onto1237,Luangiua,Austronesian,-5.49029,159.701,Ii5,Ontong Java,Hawaiian,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,onto1237_Luangiua_Austronesian,,
+paiw1248,Paiwan,Austronesian,22.3271,120.806,Ia6,Paiwan,Hawaiian,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,paiw1248_Paiwan_Austronesian,,
+pala1344,Palauan,Austronesian,7.34138,134.476678,If1,Palauans,Hawaiian,12,12,1.0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,pala1344_Palauan_Austronesian,,
+penr1237,Māngarongaro,Austronesian,-9.082238,-157.922908,Ij10,Tongarevans,Hawaiian,0,10,0.0,0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,penr1237_Māngarongaro_Austronesian,,
+puka1242,Pukapuka,Austronesian,-10.91,-165.83,Ii3,Pukapukans,Hawaiian,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,puka1242_Pukapuka_Austronesian,,
+rade1240,Rade,Austronesian,12.979,108.41,Ej10,Rade,Crow,2,3,0.6666666666666666,1,1.0,1.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,rade1240_Rade_Austronesian,,
+raka1237,Rakahanga-Manihiki,Austronesian,-10.03,-161.09,Ij4,Manihikians,Hawaiian,0,8,0.0,0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,raka1237_Rakahanga-Manihiki_Austronesian,,
+rapa1244,Rapanui,Austronesian,-27.113,-109.342,Ij9,Easter Islanders,Hawaiian,0,8,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,rapa1244_Rapanui_Austronesian,,
+raro1241,Southern Cook Island Maori,Austronesian,-21.23,-159.78,Ij1,Mangaians,Hawaiian,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,raro1241_SouthernCookIslandMaori_Austronesian,,
+renn1242,Rennell-Bellona,Austronesian,-11.6237,160.265,Ii10,Rennell Islanders,Iroquois,9,11,0.8181818181818182,1,1.0,1.0,0.0,0.0,0.0,1.0,,,,1.0,0.0,renn1242_Rennell-Bellona_Austronesian,,
+rotu1241,Rotuman,Austronesian,-12.5008,177.066,Ih6,Rotumans,Hawaiian,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,rotu1241_Rotuman_Austronesian,,
+saaa1241,Sa,Austronesian,-15.9534,168.228,Ih3,Bunlap,Iroquois,8,8,1.0,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,saaa1241_Sa_Austronesian,,
+samo1305,Samoan,Austronesian,-13.92,-171.83,Ii1,American Samoans,Hawaiian,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,samo1305_Samoan_Austronesian,,
+sout2869,Southwest Tanna,Austronesian,-19.57953,169.35603,Ih10,Tannese,Iroquois,12,12,1.0,1,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,sout2869_SouthwestTanna_Austronesian,,
+tahi1242,Tahitian,Austronesian,-17.6485,-149.45,Ij8,Tahitians,Hawaiian,0,10,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,tahi1242_Tahitian_Austronesian,,
+term1237,Termanu,Austronesian,-10.7326,123.169,Ic4,Rotinese,Iroquois,6,6,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,term1237_Termanu_Austronesian,,
+tiko1237,Tikopia,Austronesian,-12.2766,168.822,Ii2,Tikopia,Hawaiian,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,tiko1237_Tikopia_Austronesian,,
+toke1240,Tokelau,Austronesian,-9.227642,-171.780833,Ii6,Tokelau,Omaha,12,12,1.0,1,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,toke1240_Tokelau_Austronesian,,
+tong1325,Tonga (Tonga Islands),Austronesian,-21.17,-175.25,Ii12,Tongans,Hawaiian,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,tong1325_Tonga(TongaIslands)_Austronesian,,
+tuam1242,Tuamotuan,Austronesian,-16.17259,-146.321755,Ij5,Raroians,Hawaiian,0,10,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,tuam1242_Tuamotuan_Austronesian,,
+tuva1244,Tuvalu,Austronesian,-8.520813,179.198088,Ii4,Ellice,Hawaiian,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,tuva1244_Tuvalu_Austronesian,,
+wall1257,East Uvean,Austronesian,-13.2903,-176.207,Ii13,Uveans,Hawaiian,0,8,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,wall1257_EastUvean_Austronesian,,
+woge1237,Wogeo,Austronesian,-3.20238,144.089,Ie4,Wogeo,Iroquois,8,8,1.0,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,woge1237_Wogeo_Austronesian,,
+yami1254,Yami,Austronesian,22.055,121.544,Ia14,Tao,Eskimo,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,yami1254_Yami_Austronesian,,
+enap1235,Panare,Cariban,6.95035,-65.8483,Sc13,Panare,Iroquois,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,enap1235_Panare_Cariban,cariban.tree,Panare_enap1235
+macu1259,Macushi,Cariban,4.31861,-60.2209,Sc12,Macushi,Iroquois,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,macu1259_Macushi_Cariban,cariban.tree,Macushi_macu1259
+maqu1238,Maquiritari,Cariban,4.70705,-64.3877,Sc16,Ye'kuana,Iroquois,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,maqu1238_Maquiritari_Cariban,cariban.tree,Yekwana_maqu1238
+waiw1244,Waiwai,Cariban,1.50881,-59.1417,Sd7,Wai-wai,Iroquois,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,waiw1244_Waiwai_Cariban,cariban.tree,Waiwai_waiw1244
+chen1255,Chenchu,Dravidian,15.8787,79.2534,Eg1,Chenchu,Iroquois,2,2,1.0,1,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,chen1255_Chenchu_Dravidian,,
+koya1251,Koya,Dravidian,17.6772,81.2096,Eg11,Koya,Iroquois,12,12,1.0,1,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,koya1251_Koya_Dravidian,dravidian.tree,Koya_koya1251
+kuii1252,Kui (India),Dravidian,19.2043,83.5859,Eg12,Khond,Iroquois,0,6,0.0,0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,kuii1252_Kui(India)_Dravidian,,
+kuru1302,Kurukh,Dravidian,24.4644,86.4657,Ef6,Kurukh,Hawaiian,0,2,0.0,0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,kuru1302_Kurukh_Dravidian,dravidian.tree,IndianKurux_kuru1302
+tami1289,Tamil,Dravidian,10.520219,78.825989,Eg2,Tamil,Iroquois,8,8,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,tami1289_Tamil_Dravidian,dravidian.tree,Tamil_tami1289
+telu1262,Telugu,Dravidian,16.4529,78.7024,Eg10,Telugu,Iroquois,12,12,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,telu1262_Telugu_Dravidian,dravidian.tree,Telugu_telu1262
+toda1252,Toda,Dravidian,11.4184,77.0168,Eg4,Toda,Iroquois,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,toda1252_Toda_Dravidian,dravidian.tree,Toda_toda1252
+foii1241,Foi,East Kutubu,-6.47258,143.495,Ie16,Kutubu,Iroquois,8,8,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,foii1241_Foi_East_Kutubu,,
+koal1240,Koalib,Heibanic,11.69648,30.47166,Ai37,Koalib,Hawaiian,0,4,0.0,0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,koal1240_Koalib-Rere_Heibanic,global.tree,Koalib-Rere_koal1240
+moro1285,Moro,Heibanic,10.9194,30.2138,Ai40,Moro,Descriptive,0,2,0.0,0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,moro1285_Moro_Heibanic,global.tree,Moro_moro1285
+tira1254,Tira,Heibanic,11.0963,30.8092,Ai41,Tira,Descriptive,0,2,0.0,0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,tira1254_Tira_Heibanic,global.tree,Tira_tira1254
+afri1274,Afrikaans,Indo-European,-22.0,30.0,Cf2,Boers,Eskimo,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,,,,global.tree,Afrikaans_afri1274
+bela1254,Belarusian,Indo-European,53.2307,25.6038,Ch6,Byelorussians,Eskimo,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,bela1254_Belarusian_Indo-European,global.tree,Belarusian_bela1254
+beng1280,Bengali,Indo-European,24.0,90.0,Ef2,Bengali,Hawaiian,10,10,1.0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,beng1280_Bengali_Indo-European,global.tree,Bengali_beng1280
+bulg1262,Bulgarian,Indo-European,43.3646,25.047,Ch5,Bulgarians,Descriptive,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,,,bulg1262_Bulgarian_Indo-European,global.tree,Bulgarian_bulg1262
+cent1972,Central Kurdish,Indo-European,35.6539,45.8077,Ci11,Kurd,Mixed,12,12,1.0,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,cent1972_CentralKurdish_Indo-European,global.tree,CentralKurdish_cent1972
+czec1258,Czech,Indo-European,49.873398,15.10437,Ch3,Czechs,Eskimo,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,czec1258_Czech_Indo-European,global.tree,Czech_czec1258
+dutc1256,Dutch,Indo-European,52.0,5.0,Cg1,Dutch,Eskimo,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,1.0,0.0,dutc1256_Dutch_Indo-European,global.tree,Dutch_dutc1256
+guja1252,Gujarati,Indo-European,22.687,71.0962,Ef9,Gujarati,Hawaiian,6,12,0.5,1,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,guja1252_Gujarati_Indo-European,global.tree,Gujarati_guja1252
+icel1247,Icelandic,Indo-European,63.4837,-19.0212,Cg2,Icelanders,Descriptive,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,,,icel1247_Icelandic_Indo-European,global.tree,Icelandic_icel1247
+iris1253,Irish,Indo-European,53.2186,-7.61509,Cg3,Irish,Eskimo,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,iris1253_Irish_Indo-European,global.tree,Irish_iris1253
+kash1277,Kashmiri,Indo-European,34.166825,74.330455,Ef8,Kashmiri,Descriptive,12,12,1.0,1,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,kash1277_Kashmiri_Indo-European,global.tree,Kashmiri_kash1277
+lati1261,Latin,Indo-European,41.9026,12.4502,Ce3,Ancient Romans,Descriptive,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,,global.tree,Latin_lati1261
+latv1249,Latvian,Indo-European,56.826108,24.309118,ch21,Latvians,Descriptive,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,,,latv1249_Latvian_Indo-European,,
+lith1251,Lithuanian,Indo-European,55.1429,23.9601,Ch9,Lithuanians,Eskimo,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,lith1251_Lithuanian_Indo-European,global.tree,Lithuanian_lith1251
+mait1250,Maithili,Indo-European,26.3817,86.2211,Ef10,Bihari,Descriptive,12,12,1.0,1,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,mait1250_Maithili_Indo-European,,
+mode1248,Modern Greek,Indo-European,38.36,23.13,Ce7,Greeks,Eskimo,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,mode1248_ModernGreek_Indo-European,global.tree,ModernGreek_mode1248
+nucl1235,Eastern Armenian,Indo-European,40.0,45.0,Ci10,Armenians,Descriptive,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,nucl1235_EasternArmenian_Indo-European,global.tree,EasternArmenian_nucl1235
+oriy1255,Odia,Indo-European,21.0,85.0,Eg7,Hill Bhuiya,Hawaiian,11,11,1.0,1,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,oriy1255_Odia_Indo-European,global.tree,Odia_oriy1255
+russ1263,Russian,Indo-European,59.0,50.0,Ch11,Russians,Eskimo,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,,,russ1263_Russian_Indo-European,global.tree,Russian_russ1263
+sans1269,Sanskrit,Indo-European,20.0,77.0,Ef3,Indo-Iranian,Hawaiian,3,12,0.25,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,,global.tree,Sanskrit_sans1269
+serb1264,Serbian Standard,Indo-European,44.3238,21.9192,Ch1,Serbs,Hawaiian,0,12,0.0,0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,,,,,
+sind1272,Sindhi,Indo-European,26.0,69.0,Ea1,Sindhi,Descriptive,12,12,1.0,1,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,sind1272_Sindhi_Indo-European,,
+sinh1246,Sinhala,Indo-European,8.0,81.0,Eh6,Sinhalese,Iroquois,8,8,1.0,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,sinh1246_Sinhala_Indo-European,,
+stan1288,Spanish,Indo-European,40.4414,-1.11788,Ce6,Spaniards,Eskimo,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,stan1288_Spanish_Indo-European,global.tree,Spanish_stan1288
+stan1293,English,Indo-European,53.0,-1.0,Cf1,New Englanders,Eskimo,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,1.0,0.0,stan1293_English_Indo-European,global.tree,English_stan1293
+wall1255,Walloon,Indo-European,50.2235,5.14509,Cg5,Walloons,Eskimo,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,,,wall1255_Walloon_Indo-European,,
+west2386,Western Panjabi,Indo-European,30.0948,75.3474,Ea13,Punjabi,Descriptive,0,12,0.0,0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,west2386_WesternPanjabi_Indo-European,global.tree,WesternPanjabi_west2386
+abui1241,Abui,Isolate_or_Small,-8.31058,124.588,Ic2,Alorese,Hawaiian,0,8,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,abui1241_Abui_Timor-Alor-Pantar,global.tree,Abui_abui1241
+assi1247,Assiniboine,Isolate_or_Small,49.2923,-106.068,Ne11,Assiniboine,Iroquois,8,8,1.0,1,1.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,assi1247_Assiniboine_Siouan,global.tree,Assiniboine_assi1247
+atsu1245,Atsugewi,Isolate_or_Small,40.4271,-120.661,Nc4,Atsugewi,Eskimo,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,,global.tree,Atsugewi_atsu1245
+cent2142,Central Aymara,Isolate_or_Small,-17.0,-68.5,Sf2,Aymara,Hawaiian,0,12,0.0,0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,cent2142_CentralAymara_Aymaran,aymaran.tree,CentralAymara_cent2142
+cher1273,Cherokee,Isolate_or_Small,35.4664,-83.163,Ng5,Cherokee,Crow,8,8,1.0,1,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,cher1273_Cherokee_Iroquoian,global.tree,Cherokee_cher1273
+chib1270,Chibcha,Isolate_or_Small,6.24999,-74.1666,Sf6,Muisca,Eskimo,3,3,1.0,1,1.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,,,,chibchan.tree,Chibcha_chib1270
+chic1270,Chickasaw,Isolate_or_Small,34.0,-88.0,Ng14,Chickasaw,Crow,8,8,1.0,1,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,chic1270_Chickasaw_Muskogean,global.tree,Chickasaw_chic1270
+chim1301,Chimariko,Isolate_or_Small,41.0,-123.0,Nb33,Chimariko,Eskimo,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,,global.tree,Chimariko_chim1301
+chip1261,Chipewyan,Isolate_or_Small,58.98,-104.44,Na30,Dene,Hawaiian,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,chip1261_Chipewyan_Athabaskan-Eyak-Tlingit,athabaskaneyaktlingit.tree,Chipewyan_chip1261
+choc1276,Choctaw,Isolate_or_Small,32.25,-88.5,Ng12,Choctaw,Crow,8,8,1.0,1,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,choc1276_Choctaw_Muskogean,global.tree,Choctaw_choc1276
+cree1270,Creek,Isolate_or_Small,31.0,-87.5,Ng3,Muscogee,Crow,8,8,1.0,1,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,cree1270_Creek_Muskogean,global.tree,Creek_cree1270
+crow1244,Crow,Isolate_or_Small,45.368,-107.874,Ne4,Crow,Crow,8,8,1.0,1,1.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,crow1244_Crow_Siouan,global.tree,Crow_crow1244
+cube1242,Cubeo,Isolate_or_Small,1.32382,-70.1939,Se5,Cubeo,Iroquois,12,12,1.0,1,,,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,cube1242_Cubeo_Tucanoan,global.tree,Cubeo_cube1242
+cusc1236,Cusco Quechua,Isolate_or_Small,-14.0853,-71.7663,Sf1,Inca,Hawaiian,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,cusc1236_CuscoQuechua_Quechuan,global.tree,CuscoQuechua_cusc1236
+dako1258,Dakota,Isolate_or_Small,47.6857,-102.12,Ne20,Santee,Iroquois,8,8,1.0,1,1.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,dako1258_Dakota_Siouan,global.tree,Dakota_dako1258
+dogr1252,Dogrib,Isolate_or_Small,62.3823,-114.193,Na15,Tlicho,Hawaiian,1,8,0.125,0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,,,dogr1252_Dogrib_Athabaskan-Eyak-Tlingit,athabaskaneyaktlingit.tree,Dogrib_dogr1252
+gras1249,Grass Koiari,Isolate_or_Small,-9.51218,147.437,Ie24,Koiari,Hawaiian,0,12,0.0,0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,gras1249_GrassKoiari_Koiarian,global.tree,GrassKoiari_gras1249
+gwic1235,Gwich'in,Isolate_or_Small,67.4307,-142.963,Na20,Kutchin,Hawaiian,1,8,0.125,0,1.0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,gwic1235_Gwichin_Athabaskan-Eyak-Tlingit,athabaskaneyaktlingit.tree,Gwichin_gwic1235
+hida1246,Hidatsa,Isolate_or_Small,47.7534,-102.528,Ne15,Hidatsa,Crow,8,8,1.0,1,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,hida1246_Hidatsa_Siouan,global.tree,Hidatsa_hida1246
+jica1244,Jicarilla Apache,Isolate_or_Small,36.8079,-107.007,Nh16,Jicarilla,Iroquois,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,jica1244_JicarillaApache_Athabaskan-Eyak-Tlingit,athabaskaneyaktlingit.tree,JicarillaApache_jica1244
+kala1399,Kalaallisut,Isolate_or_Small,69.3761,-52.864,Na25,Kalaallit (West Greenland),Eskimo,0,5,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,,,kala1399_Kalaallisut_Eskimo-Aleut,eskimoaleut.tree,Kalaallisut_kala1399
+lake1258,Lake Miwok,Isolate_or_Small,39.0021,-122.621,Nc21,Lake Miwok,Omaha,6,6,1.0,1,,,0.0,0.0,0.0,1.0,,,,0.0,1.0,,global.tree,LakeMiwok_lake1258
+lako1247,Lakota,Isolate_or_Small,46.3699,-103.95,Ne8,Teton,Iroquois,8,8,1.0,1,1.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,lako1247_Lakota_Siouan,global.tree,Lakota_lako1247
+lipa1241,Lipan Apache,Isolate_or_Small,33.2748,-105.819,Nh24,Lipan Apache,Hawaiian,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,,athabaskaneyaktlingit.tree,LipanApache_lipa1241
+mapu1245,Mapudungun,Isolate_or_Small,-38.7392,-71.277,Sg2,Mapuche,Omaha,0,12,0.0,0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,mapu1245_Mapudungun_Araucanian,,
+meri1244,Meriam,Isolate_or_Small,-9.59575,143.773,Ie14,Miriam,Iroquois,12,12,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,meri1244_Meriam_Eastern_Trans-Fly,easterntransfly.tree,Meriam_meri1244
+mesc1238,Mescalero-Chiricahua Apache,Isolate_or_Small,33.1291,-105.566,Nh1,Chiricahua,Hawaiian,3,12,0.25,0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,mesc1238_Mescalero-ChiricahuaApache_Athabaskan-Eyak-Tlingit,athabaskaneyaktlingit.tree,Mescalero-ChiricahuaApache_mesc1238
+murr1258,Murriny Patha,Isolate_or_Small,-14.74852,129.70152,Id7,Murriny Patha,Iroquois,12,12,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,murr1258_MurrinyPatha_Southern_Daly,,
+namb1293,Nambo,Isolate_or_Small,-8.74501,141.931,Ie5,Keraki,Iroquois,8,8,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,namb1293_Nambo_Morehead-Wasur,global.tree,Nambo_namb1293
+nava1243,Navajo,Isolate_or_Small,36.2106,-110.082,Nh3,Navajo,Iroquois,0,12,0.0,0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,nava1243_Navajo_Athabaskan-Eyak-Tlingit,athabaskaneyaktlingit.tree,Navajo_nava1243
+nina1238,Ninam,Isolate_or_Small,4.03894,-62.7801,Sd6,Shiriana,Iroquois,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,nina1238_Ninam_Yanomamic,global.tree,Ninam_nina1238
+nort2952,Northeast Maidu,Isolate_or_Small,40.4102,-120.645,Nc12,Maidu,Iroquois,12,12,1.0,1,1.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,,global.tree,NortheastMaidu_nort2952
+nort2966,Northern Pomo,Isolate_or_Small,39.1084,-123.209,Nc17,Northern Pomo,Omaha,5,6,0.8333333333333334,1,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,,global.tree,NorthernPomo_nort2966
+nort2972,Northern Emberá,Isolate_or_Small,7.12761,-77.574,Sa4,Emberá,Hawaiian,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,nort2972_NorthernEmberá_Chocoan,chocoan.tree,NorthernEmbera_nort2972
+nucl1622,Marind,Isolate_or_Small,-8.15651,140.009,Ie19,Marind-Amin,Mixed,6,12,0.5,1,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,nucl1622_Marind_Anim,anim.tree,Marind_nucl1622
+nucl1643,Japanese,Isolate_or_Small,35.0,135.0,Ed5,Japanese,Eskimo,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,nucl1643_Japanese_Japonic,global.tree,Japanese_nucl1643
+nucl1649,Southern-Coastal Tsimshian,Isolate_or_Small,52.59103,-128.544545,Nb7,Tsimshian,Iroquois,0,12,0.0,0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,nucl1649_Southern-CoastalTsimshian_Tsimshian,global.tree,Southern-CoastalTsimshian_nucl1649
+onaa1245,Selk'nam,Isolate_or_Small,-54.0,-68.5,Sg3,Ona,Eskimo,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,,chonan.tree,Selknam_onaa1245
+pawn1254,Pawnee,Isolate_or_Small,36.2862,-96.8937,Nf6,Pawnee,Crow,8,8,1.0,1,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,pawn1254_Pawnee_Caddoan,caddoan.tree,Pawnee_pawn1254
+pume1238,Pumé,Isolate_or_Small,7.10677,-67.5996,Sc2,Pumé,Hawaiian,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,pume1238_Pumé_Pume,global.tree,Pume_pume1238
+sene1264,Seneca,Isolate_or_Small,42.56,-77.53,Ng10,Seneca,Iroquois,8,8,1.0,1,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,,,sene1264_Seneca_Iroquoian,global.tree,Seneca_sene1264
+seri1257,Seri,Isolate_or_Small,28.9877,-112.384,Ni4,Seri,Hawaiian,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,seri1257_Seri_Seri,global.tree,Seri_seri1257
+shas1239,Shasta,Isolate_or_Small,41.7587,-122.738,Nb32,Shasta,Iroquois,6,6,1.0,1,1.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,,,
+sout2959,South Slavey,Isolate_or_Small,59.8794,-117.047,Na17,DeneTha,Hawaiian,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,sout2959_SouthSlavey_Athabaskan-Eyak-Tlingit,athabaskaneyaktlingit.tree,SouthSlavey_sout2959
+toba1269,Toba,Isolate_or_Small,-23.77,-61.96,Sh8,Toba,Hawaiian,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,toba1269_Toba_Guaicuruan,global.tree,Toba_toba1269
+tzel1254,Tzeltal,Isolate_or_Small,16.6384,-92.2786,Sa2,Tzeltal,Omaha,0,12,0.0,0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,tzel1254_Tzeltal_Mayan,global.tree,Tzeltal_tzel1254
+west2615,Western Apache,Isolate_or_Small,33.8574,-110.123,Nh17,Western Apache,Iroquois,3,12,0.25,0,1.0,1.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,west2615_WesternApache_Athabaskan-Eyak-Tlingit,athabaskaneyaktlingit.tree,WesternApache_west2615
+wyan1247,Huron-Wyandot,Isolate_or_Small,44.33,-77.5,Ng1,Huron,Iroquois,8,8,1.0,1,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,1.0,wyan1247_Huron-Wyandot_Iroquoian,global.tree,Huron-Wyandot_wyan1247
+yama1264,Yámana,Isolate_or_Small,-55.2748,-68.2648,Sg1,Yahgan,Eskimo,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,yama1264_Yámana_Yamana,global.tree,Yamana_yama1264
+yele1255,Yele (Yélî Dnye),Isolate_or_Small,-11.3796,154.127,Ig11,Rossel Islanders,Crow,12,12,1.0,1,1.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,yele1255_Yele_Yele,global.tree,Yele_yele1255
+kron1241,Krongo,Kadu,10.51,30.0,Ai38,Korongo,Descriptive,2,2,1.0,1,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,kron1241_Krongo_Kadugli-Krongo,global.tree,Krongo_kron1241
+tuli1249,Tulishi,Kadu,11.4507,29.108,Ai42,Tullishi,Hawaiian,0,2,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,tuli1249_Tulishi_Kadugli-Krongo,global.tree,Tulishi_tuli1249
+sout2949,Southern Kiwai,Kiwaian,-8.64889,143.244,Ie13,Kiwai,Iroquois,0,8,0.0,0,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,sout2949_SouthernKiwai_Kiwaian,global.tree,SouthernKiwai_sout2949
+kore1280,Korean,Koreanic,38.3,127.2,Ed1,Koreans,Eskimo,0,12,0.0,0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,kore1280_Korean_Koreanic,,
+juho1239,"!Kung, Southeastern Ju, or Ju'hoan",Kxa,-19.69,20.77,Aa1,!Kung,Eskimo,0,8,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,juho1239_South-EasternJu_Kxa,global.tree,South-EasternJu_juho1239
+ngil1242,Ngile,Narrow Talodi,10.7194,29.997,Ai39,Mesakin,Iroquois,4,4,1.0,1,1.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,ngil1242_Ngile_Narrow_Talodi,global.tree,Ngile_ngil1242
+nuer1246,Nuer,Nilotic,8.13911,32.3829,Aj3,Nuer,Descriptive,4,4,1.0,1,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,nuer1246_Nuer_Nilotic,global.tree,Nuer_nuer1246
+shil1265,Shilluk,Nilotic,9.85472,31.7926,Ai6,Shilluk,Descriptive,4,4,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,shil1265_Shilluk_Nilotic,global.tree,Shilluk_shil1265
+dill1242,Dilling,Nubian,12.0347,29.6056,Ai8,Dilling,Descriptive,2,4,0.5,1,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,dill1242_Dilling_Nubian,global.tree,Dilling_dill1242
+ekar1243,Ekari,Nuclear Trans New Guinea,-3.88974,136.018,Ie1,Mee,Iroquois,8,8,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,ekar1243_Ekari_Nuclear_Trans_New_Guinea,global.tree,Ekari_ekar1243
+enga1252,Enga,Nuclear Trans New Guinea,-5.46,143.69,Ie7,Enga,Iroquois,4,4,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,enga1252_Enga_Nuclear_Trans_New_Guinea,global.tree,Enga_enga1252
+fore1270,Fore,Nuclear Trans New Guinea,-6.64473,145.5065,Ie31,Fore,Iroquois,8,8,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,fore1270_Fore_Nuclear_Trans_New_Guinea,global.tree,Fore_fore1270
+umbu1258,Umbu-Ungu,Nuclear Trans New Guinea,-5.9513,143.97,Ie11,Kakoli,Iroquois,12,12,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,umbu1258_Umbu-Ungu_Nuclear_Trans_New_Guinea,global.tree,Umbu-Ungu_umbu1258
+amas1236,Ama,Nyimang,12.0993,29.4332,Ai43,Nyimang,Descriptive,0,4,0.0,0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,amas1236_Ama(Sudan)_Nyimang,global.tree,AmaSudan_amas1236
+dhuw1249,Dhuwal,Pama-Nyungan,-12.7825,136.008,Id2,"Yolngu, Dhuwal",Sudanese,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,dhuw1249_Dhuwal_Pama-Nyungan,,
+dier1241,Dieri,Pama-Nyungan,-28.1667,138.0,Id4,Diyari,Iroquois,12,12,1.0,1,0.0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,dier1241_Dieri_Pama-Nyungan,global.tree,Dieri_dier1241
+kari1304,Kariyarra,Pama-Nyungan,-20.445,118.613,Id5,Kariyarra,Iroquois,12,12,1.0,1,1.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,,,
+wang1291,Ngiyambaa,Pama-Nyungan,-30.6481,146.18,Id9,Ngiyambaa,Iroquois,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,wang1291_Ngiyambaa_Pama-Nyungan,global.tree,Ngiyambaa_wang1291
+warl1254,Warlpiri,Pama-Nyungan,-20.1008,131.05,Id10,Walbiri,Iroquois,9,12,0.75,1,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,warl1254_Warlpiri_Pama-Nyungan,global.tree,Warlpiri_warl1254
+iatm1242,Iatmul,Sepik,-4.30064,143.316,Ie35,Iatmul,Omaha,2,2,1.0,1,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,iatm1242_Iatmul_Ndu,global.tree,Iatmul_iatm1242
+mand1415,Mandarin Chinese,Sino-Tibetan,39.9,116.4,Ed10,Shantung,Descriptive,4,8,0.5,1,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,mand1415_MandarinChinese_Sino-Tibetan,global.tree,MandarinChinese_mand1415
+awet1244,Awetí,Tupian,-12.38,-53.39,Si9,Aweti,Iroquois,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,1.0,,,,,,awet1244_Awetí_Tupian,,
+kama1373,Kamayurá,Tupian,-12.2661,-53.4651,Si5,Kamayurá,Iroquois,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0,kama1373_Kamayurá_Tupian,global.tree,Kamayura_kama1373
+mbya1239,Mbyá Guaraní,Tupian,-26.02,-52.71,Sj10,Cayua,Hawaiian,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,,,mbya1239_MbyáGuaraní_Tupian,global.tree,MbyaGuarani_mbya1239
+mund1330,Mundurukú,Tupian,-8.41095,-57.691,Sd1,Munduruku,Mixed,2,10,0.2,0,1.0,1.0,0.0,1.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,mund1330_Mundurukú_Tupian,global.tree,Munduruku_mund1330
+siri1273,Sirionó,Tupian,-15.5298,-63.9688,Se1,Sirionó,Crow,9,9,1.0,1,1.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,siri1273_Sirionó_Tupian,global.tree,Siriono_siri1273
+tapi1254,Tapirapé,Tupian,-10.5373,-50.5438,Sd2,Tapirapé,Hawaiian,0,8,0.0,0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,tapi1254_Tapirapé_Tupian,global.tree,Tapirape_tapi1254
+temb1276,Tenetehara,Tupian,-2.6123,-48.2359,Sj6,Tenetehara,Hawaiian,0,8,0.0,0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,temb1276_Tenetehara_Tupian,global.tree,Tenetehara_temb1276
+kaza1248,Kazakh,Turkic,41.8729,65.7709,Eb1,Kazakh,Omaha,5,7,0.7142857142857143,1,1.0,1.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,kaza1248_Kazakh_Turkic,global.tree,Kazakh_kaza1248
+kumy1244,Kumyk,Turkic,43.0,47.0,Ci3,Kumyk,Eskimo,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,,,kumy1244_Kumyk_Turkic,global.tree,Kumyk_kumy1244
+nucl1301,Turkish,Turkic,39.8667,32.8667,Ci5,Turks,Descriptive,0,12,0.0,0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,1.0,0.0,nucl1301_Turkish_Turkic,global.tree,Turkish_nucl1301
+erzy1239,Erzya,Uralic,52.8548,45.3901,ch15,Erzya Mordvins,Eskimo,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,erzy1239_Erzya_Uralic,global.tree,Erzya_erzy1239
+esto1258,Estonian,Uralic,58.55,25.82,ch16,Estonians,Descriptive,0,4,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,,,esto1258_Estonian_Uralic,global.tree,Estonian_esto1258
+hung1274,Hungarian,Uralic,46.90685857,19.65552714,Ch8,Magyar,Eskimo,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,hung1274_Hungarian_Uralic,global.tree,Hungarian_hung1274
+ingr1248,Ingrian,Uralic,59.47403,29.71145,ch18,Ingrians,Descriptive,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,ingr1248_Ingrian_Uralic,global.tree,Ingrian_ingr1248
+khan1273,Kazym-Berezover-Suryskarer Khanty,Uralic,62.4308,66.1218,Ec10,Ob Ostyak,Omaha,0,12,0.0,0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,khan1273_Kazym-Berezover-SuryskarerKhanty_Uralic,global.tree,Kazym-Berezover-SuryskarerKhanty_khan1273
+mans1258,Northern Mansi,Uralic,64.4118,61.344,ec15,Mansi,Mixed,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,mans1258_NorthernMansi_Uralic,global.tree,NorthernMansi_mans1258
+nene1249,Tundra Nenets,Uralic,66.1775,71.0234,Ec4,Yurak-Samoyeds,Eskimo,0,1,0.0,0,1.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,0.0,nene1249_TundraNenets_Uralic,global.tree,TundraNenets_nene1249
+ngan1291,Nganasan,Uralic,73.14,86.21,ec12,Nganasan,Mixed,0,4,0.0,0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,ngan1291_Nganasan_Uralic,global.tree,Nganasan_ngan1291
+nort2671,North Saami,Uralic,68.72,22.11,Cg4,Sami,Eskimo,0,4,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,nort2671_NorthSaami_Uralic,global.tree,NorthSaami_nort2671
+veps1250,Veps,Uralic,60.3353,34.7865,ch27,Veps,Descriptive,0,4,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,veps1250_Veps_Uralic,global.tree,Veps_veps1250
+cent2131,Central Tarahumara,Uto-Aztecan,27.5648,-107.154,Ni1,Tarahumara,Hawaiian,1,6,0.1666666666666666,0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,cent2131_CentralTarahumara_Uto-Aztecan,global.tree,CentralTarahumara_cent2131
+chem1251,Chemehuevi,Uto-Aztecan,35.356093,-116.438436,Nd54,Chemehuevi,Hawaiian,2,12,0.1666666666666666,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,,,
+coma1245,Comanche,Uto-Aztecan,34.0,-101.0,Ne3,Comanche,Hawaiian,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,1.0,coma1245_Comanche_Uto-Aztecan,global.tree,Comanche_coma1245
+cupe1243,Cupeño,Uto-Aztecan,33.3148,-116.515,Nc32,Cupeño,Iroquois,4,6,0.6666666666666666,1,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,,global.tree,Cupeno_cupe1243
+luis1253,Luiseno-Juaneño,Uto-Aztecan,33.3184,-116.939,Nc33,Luiseño,Iroquois,3,3,1.0,1,0.0,0.0,0.0,1.0,1.0,0.0,0.0,1.0,0.0,0.0,1.0,,global.tree,Luiseno-Juaneno_luis1253
+opat1246,Teguima,Uto-Aztecan,31.15211,-110.06212,Ni8,Opata,Eskimo,0,12,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,,,,global.tree,Teguima_opat1246
+pana1305,Panamint,Uto-Aztecan,36.0007,-117.901,Nd31,Koso,Hawaiian,0,12,0.0,0,1.0,1.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,1.0,pana1305_Panamint_Uto-Aztecan,global.tree,Panamint_pana1305
+sout2969,Southern Paiute,Uto-Aztecan,37.0,-114.0,Nd51,Moapa,Hawaiian,0,6,0.0,0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,,,
+utee1244,Ute,Uto-Aztecan,38.0,-109.0,Nd2,Southern Ute,Hawaiian,0,8,0.0,0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,,,

@@ -1,0 +1,47 @@
+ID,Name,Glottocode,Glottolog_Name,ISO639P3code,Macroarea,Latitude,Longitude,Family,Label,Project,ProjectFile,ProjectName,EntryDate,Comment,Link,Set,In_PJ2020
+v_arizonayaquiyaqu1251a,Yaqui,yaqu1251,Yaqui,yaq,North America,29.9446,-110.681,Uto-Aztecan,Arizona_Yaqui_yaqu1251a,varikin,Arizona_Yaqui_yaqu1251a.txt,,,,,Varikin,True
+v_aztecclas1250,Classical Nahuatl,clas1250,Classical Nahuatl,nci,North America,19.72,-96.97,Uto-Aztecan,Aztec_clas1250,varikin,Aztec_clas1250.txt,,,,,Varikin,False
+v_bannockbann1248,Bannock,bann1248,Bannock,,North America,,,Uto-Aztecan,Bannock_bann1248,varikin,Bannock_bann1248.txt,,,,,Varikin,False
+v_cahuillacahu1264,Cahuilla,cahu1264,Cahuilla,chl,North America,33.5324,-116.691,Uto-Aztecan,Cahuilla_cahu1264,varikin,Cahuilla_cahu1264.txt,,,,,Varikin,True
+v_chemehuevichem1251,Chemehuevi,chem1251,Chemehuevi,,North America,35.356093,-116.438436,Uto-Aztecan,Chemehuevi_chem1251,varikin,Chemehuevi_chem1251.txt,,,,,Varikin,True
+v_coloradouteutee1244a,Ute,utee1244,Ute,,North America,38.0,-109.0,Uto-Aztecan,Colorado_Ute_utee1244a,varikin,Colorado_Ute_utee1244a.txt,,,,,Varikin,False
+v_comanchecoma1245,Comanche,coma1245,Comanche,com,North America,34.0,-101.0,Uto-Aztecan,Comanche_coma1245,varikin,Comanche_coma1245.txt,,,,,Varikin,True
+v_coraelna1235,El Nayar Cora,elna1235,El Nayar Cora,crn,North America,22.4099,-104.467,Uto-Aztecan,Cora_elna1235,varikin,Cora_elna1235.txt,,,,,Varikin,False
+v_cupenocupe1243,Cupeño,cupe1243,Cupeño,cup,North America,33.3148,-116.515,Uto-Aztecan,Cupeño_cupe1243,varikin,Cupeño_cupe1243.txt,,,,,Varikin,False
+v_eudeveeude1234,Eudeve,eude1234,Eudeve,,North America,28.5,-110.0,Uto-Aztecan,Eudeve_eude1234,varikin,Eudeve_eude1234.txt,,,,,Varikin,False
+v_gabrielinotong1329,Tongva,tong1329,Tongva,xgf,North America,34.1,-118.11,Uto-Aztecan,Gabrielino_tong1329,varikin,Gabrielino_tong1329.txt,,,,,Varikin,False
+v_guarijiohuar1255,Huarijio,huar1255,Huarijio,var,North America,27.8685,-108.437,Uto-Aztecan,Guarijio_huar1255,varikin,Guarijio_huar1255.txt,,,,,Varikin,False
+v_highlandpueblanahuatlhigh1278,Highland Puebla Nahuatl,high1278,Highland Puebla Nahuatl,azz,North America,20.1554,-97.5556,Uto-Aztecan,Highland_Puebla_Nahuatl_high1278,varikin,Highland_Puebla_Nahuatl_high1278.txt,,,,,Varikin,False
+v_hopihopi1249,Hopi,hopi1249,Hopi,hop,North America,35.7653,-110.535,Uto-Aztecan,Hopi_hopi1249,varikin,Hopi_hopi1249.txt,,,,,Varikin,True
+v_hopishopi1249b,Hopi,hopi1249,Hopi,hop,North America,35.7653,-110.535,Uto-Aztecan,Hopi_S__hopi1249b,varikin,Hopi_S__hopi1249b.txt,,,,,Varikin,True
+v_huastecnahuatlhuas1257,Huasteca Nahuatl,huas1257,Huasteca Nahuatl,,,,,Uto-Aztecan,Huastec_Nahuatl_huas1257,varikin,Huastec_Nahuatl_huas1257.txt,,,,,Varikin,False
+v_huicholhuic1243,Huichol,huic1243,Huichol,hch,North America,21.954,-104.062,Uto-Aztecan,Huichol_huic1243,varikin,Huichol_huic1243.txt,,,,,Varikin,True
+v_kawaiisukawa1283,Kawaiisu,kawa1283,Kawaiisu,xaw,North America,36.0538,-118.679,Uto-Aztecan,Kawaiisu_kawa1283,varikin,Kawaiisu_kawa1283.txt,,,,,Varikin,True
+v_kitanemukserr1255b,Serrano,serr1255,Serrano,ser,North America,33.9479,-116.772,Uto-Aztecan,Kitanemuk_serr1255b,varikin,Kitanemuk_serr1255b.txt,,,,,Varikin,True
+v_lowerpimapimabajopima1248,Pima Bajo,pima1248,Pima Bajo,pia,North America,28.654,-108.326,Uto-Aztecan,Lower_Pima_Pima_Bajo_pima1248,varikin,Lower_Pima_Pima_Bajo_pima1248.txt,,,,,Varikin,False
+v_luisenoluis1253,Luiseno-Juaneño,luis1253,Luiseno-Juaneño,lui,North America,33.3184,-116.939,Uto-Aztecan,Luiseńo_luis1253,varikin,Luiseńo_luis1253.txt,,,,,Varikin,False
+v_mayomayo1264,Mayo,mayo1264,Mayo,mfy,North America,26.4522,-108.981,Uto-Aztecan,Mayo_mayo1264,varikin,Mayo_mayo1264.txt,,,,,Varikin,False
+v_monomono1275,Mono (USA),mono1275,Mono (USA),mnr,North America,37.1935,-119.347,Uto-Aztecan,Mono_mono1275,varikin,Mono_mono1275.txt,,,,,Varikin,False
+v_nevomepima1248b,Pima Bajo,pima1248,Pima Bajo,pia,North America,28.654,-108.326,Uto-Aztecan,Nevome_pima1248b,varikin,Nevome_pima1248b.txt,,,,,Varikin,False
+v_northernpaiutenort2954,Northern Paiute,nort2954,Northern Paiute,pao,North America,40.0799,-119.536,Uto-Aztecan,Northern_Paiute_nort2954,varikin,Northern_Paiute_nort2954.txt,,,,,Varikin,True
+v_northerntepehuannort2959,Northern Tepehuan,nort2959,Northern Tepehuan,ntp,North America,26.4348,-107.379,Uto-Aztecan,Northern_Tepehuan_nort2959,varikin,Northern_Tepehuan_nort2959.txt,,,,,Varikin,True
+v_northnorthernpaiutenort1551,North Northern Paiute,nort1551,North Northern Paiute,,North America,,,Uto-Aztecan,North_Northern_Paiute_nort1551,varikin,North_Northern_Paiute_nort1551.txt,,,,,Varikin,False
+v_opataopat1246,Teguima,opat1246,Teguima,opt,North America,31.15211,-110.06212,Uto-Aztecan,Opata_opat1246,varikin,Opata_opat1246.txt,,,,,Varikin,False
+v_pimadeyepachicchih1238,Chihuahua Pima Bajo,chih1238,Chihuahua Pima Bajo,,North America,,,Uto-Aztecan,Pima_de_Yepáchic_chih1238,varikin,Pima_de_Yepáchic_chih1238.txt,,,,,Varikin,False
+v_pipilpipi1250,Pipil,pipi1250,Pipil,ppl,North America,13.8931,-89.443,Uto-Aztecan,Pipil_pipi1250,varikin,Pipil_pipi1250.txt,,,,,Varikin,False
+v_serranoserr1255,Serrano,serr1255,Serrano,ser,North America,33.9479,-116.772,Uto-Aztecan,Serrano_serr1255,varikin,Serrano_serr1255.txt,,,,,Varikin,True
+v_shoshonishos1248,Shoshoni,shos1248,Shoshoni,shh,North America,41.0,-116.0,Uto-Aztecan,Shoshoni_shos1248,varikin,Shoshoni_shos1248.txt,,,,,Varikin,False
+v_southeasterntepehuanosout2976,Southeastern Tepehuan,sout2976,Southeastern Tepehuan,stp,North America,23.1584,-103.983,Uto-Aztecan,Southeastern_Tepehuano_sout2976,varikin,Southeastern_Tepehuano_sout2976.txt,,,,,Varikin,False
+v_southernpaiutesout2969,Southern Paiute,sout2969,Southern Paiute,,North America,37.0,-114.0,Uto-Aztecan,Southern_Paiute_sout2969,varikin,Southern_Paiute_sout2969.txt,,,,,Varikin,True
+v_southerntepehuansout2975,Southern Tepehuan,sout2975,Southern Tepehuan,,,,,Uto-Aztecan,Southern_Tepehuan_sout2975,varikin,Southern_Tepehuan_sout2975.txt,,,,,Varikin,False
+v_southerntepehuanwsout2977,Southwestern Tepehuan,sout2977,Southwestern Tepehuan,tla,North America,23.2553,-104.688,Uto-Aztecan,Southern_Tepehuan_W__sout2977,varikin,Southern_Tepehuan_W__sout2977.txt,,,,,Varikin,False
+v_southernuteutee1244,Ute,utee1244,Ute,,North America,38.0,-109.0,Uto-Aztecan,Southern_Ute_utee1244,varikin,Southern_Ute_utee1244.txt,,,,,Varikin,False
+v_tarahumaracent2131,Central Tarahumara,cent2131,Central Tarahumara,tar,North America,27.5648,-107.154,Uto-Aztecan,Tarahumara_cent2131,varikin,Tarahumara_cent2131.txt,,,,,Varikin,False
+v_tohonooodhamtoho1245,Tohono O'odham,toho1245,Tohono O'odham,ood,North America,31.7973,-111.995,Uto-Aztecan,Tohono_O_odham_toho1245,varikin,Tohono_O_odham_toho1245.txt,,,,,Varikin,False
+v_tubartuba1279,Tubar,tuba1279,Tubar,tbu,North America,30.0,-111.0,Uto-Aztecan,Tubar_tuba1279,varikin,Tubar_tuba1279.txt,,,,,Varikin,False
+v_tubatulabaltuba1278,Tübatulabal,tuba1278,Tübatulabal,tub,North America,35.327,-117.163,Uto-Aztecan,Tübatülabal_tuba1278,varikin,Tübatülabal_tuba1278.txt,,,,,Varikin,False
+v_tumpishashoshonipana1305,Panamint,pana1305,Panamint,par,North America,36.0007,-117.901,Uto-Aztecan,Tümpisha_Shoshoni_pana1305,varikin,Tümpisha_Shoshoni_pana1305.txt,,,,,Varikin,False
+v_westernshoshoniwest2622,Western Shoshoni,west2622,Western Shoshoni,,North America,,,Uto-Aztecan,Western_Shoshoni_west2622,varikin,Western_Shoshoni_west2622.txt,,,,,Varikin,False
+v_whitemesauteutee1244b,Ute,utee1244,Ute,,North America,38.0,-109.0,Uto-Aztecan,White_Mesa_Ute_utee1244b,varikin,White_Mesa_Ute_utee1244b.txt,,,,,Varikin,False
+v_yaquiyaqu1251,Yaqui,yaqu1251,Yaqui,yaq,North America,29.9446,-110.681,Uto-Aztecan,Yaqui_yaqu1251,varikin,Yaqui_yaqu1251.txt,,,,,Varikin,True
+p_morgan1871utahstabegwachesutes1238,Ute-Southern Paiute,utes1238,Ute-Southern Paiute,ute,North America,40.0965,-110.305,Uto-Aztecan,Morgan1871_Utahs_(Tabegwaches)_utes1238,parabank,Morgan1871 Utahs (Tabegwaches) utes1238.txt,,,,,Parabank,False

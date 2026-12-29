@@ -1,0 +1,7 @@
+Tree,Model,N_Glottocodes,N_Families,Beta_Mean,Beta_SD,HDI_3%,HDI_97%,P_Beta_Gt_0,Sigma_Phylo,Sigma_Space,Max_Rhat
+Bouckaert2026,para_neq_cross ~ Norm_Matrilocal,223,27,1.068,1.309,-1.279,3.537,0.79,4.768,5.133,1.0
+Bouckaert2026,para_neq_cross ~ Norm_Patrilocal,223,27,0.6,1.085,-1.352,2.735,0.712,4.853,5.07,1.0
+Bouckaert2026,sib_eq_cross ~ Norm_Ambilocal_Bilocal,222,27,0.83,0.792,-0.6,2.376,0.8585,0.648,0.895,1.01
+GLED_2022,para_neq_cross ~ Norm_Unilineal,136,23,3.917,1.043,1.941,5.837,0.999875,4.415,2.854,1.01
+GLED_2022,para_neq_cross ~ Norm_Patrilineal,136,23,2.284,1.131,0.137,4.383,0.978625,4.484,3.175,1.0
+GLED_2022,sib_eq_cross ~ Norm_Neolocal,132,23,-1.161,1.241,-3.585,1.094,0.17025,1.295,1.106,1.0

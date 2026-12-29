@@ -1,0 +1,352 @@
+Glottocode,Name,Family,EA027,N_Matched_Pairs,KB_Sib_Eq_Para,KB_Sib_Eq_Cross,KB_Para_Neq_Cross_Prop
+abui1241,Abui,,Hawaiian,8.0,1,1,0.0
+afri1274,Afrikaans,Indo-European,Eskimo,12.0,0,0,0.0
+akla1241,Aklanon,Austronesian,Hawaiian,12.0,0,0,0.0
+amas1236,Ama,Nyimang,Descriptive,4.0,0,0,0.0
+amha1245,Amharic,Afro-Asiatic,Eskimo,12.0,0,0,1.0
+amis1246,Amis,Austronesian,Eskimo,0.0,,,
+arik1262,Arikara,,Crow,0.0,1,,
+assi1247,Assiniboine,,Iroquois,8.0,1,0,1.0
+atay1247,Atayal,Austronesian,Hawaiian,0.0,,,
+atsu1245,Atsugewi,,Eskimo,12.0,0,0,0.0
+awet1244,Awetí,Tupian,Iroquois,12.0,1,1,0.0
+bali1278,Balinese,Austronesian,Hawaiian,12.0,0,0,0.0
+bann1248,Bannock,Uto-Aztecan,Hawaiian,8.0,1,1,0.0
+bata1289,Batak Toba,Austronesian,Sudanese,0.0,,,
+bela1254,Belarusian,Indo-European,Eskimo,12.0,0,0,0.0
+bena1262,Bena (Tanzania),Atlantic-Congo,Iroquois,10.0,1,0,1.0
+beng1280,Bengali,Indo-European,Hawaiian,10.0,0,0,1.0
+bila1255,Bila,Atlantic-Congo,Hawaiian,12.0,0,0,1.0
+binj1250,Binja,Atlantic-Congo,Mixed,,,,
+bloo1239,Blood,Algic,Hawaiian,6.0,1,0,1.0
+buku1249,Bukusu,Atlantic-Congo,Descriptive,12.0,1,1,0.0
+bulg1262,Bulgarian,Indo-European,Descriptive,12.0,0,0,0.0
+bunu1267,Bunun,Austronesian,Hawaiian,6.0,0,0,1.0
+bush1247,Bushoong,Atlantic-Congo,Hawaiian,12.0,0,0,0.0
+cahu1264,Cahuilla,Uto-Aztecan,Iroquois,0.0,,0,
+carn1240,Car Nicobarese,Austroasiatic,Eskimo,0.0,,,
+caro1242,Carolinian,Austronesian,Hawaiian,,,,
+cebu1242,Cebuano,Austronesian,Eskimo,12.0,0,0,0.0
+cent1972,Central Kurdish,Indo-European,Mixed,12.0,0,0,1.0
+cent2089,Central Subanen,Austronesian,Hawaiian,0.0,,,
+cent2131,Central Tarahumara,Uto-Aztecan,Hawaiian,6.0,1,1,0.16666666666666666
+cent2142,Central Aymara,,Hawaiian,12.0,0,0,0.0
+chac1249,Cha'palaa,,Hawaiian,0.0,,,
+cham1312,Chamorro,Austronesian,Eskimo,12.0,0,0,0.0
+chem1251,Chemehuevi,Uto-Aztecan,Hawaiian,12.0,0,0,0.16666666666666666
+chen1255,Chenchu,Dravidian,Iroquois,2.0,0,0,1.0
+cher1273,Cherokee,,Crow,8.0,1,0,1.0
+chey1247,Cheyenne,Algic,Hawaiian,0.0,1,,
+chib1270,Chibcha,,Eskimo,3.0,1,0,1.0
+chic1270,Chickasaw,,Crow,8.0,1,0,1.0
+chim1301,Chimariko,,Eskimo,12.0,0,0,0.0
+chip1261,Chipewyan,,Hawaiian,12.0,0,0,0.0
+choc1276,Choctaw,,Crow,8.0,1,0,1.0
+chok1245,Chokwe,Atlantic-Congo,Iroquois,12.0,1,0,1.0
+chuu1238,Chuukese,Austronesian,Crow,8.0,1,1,0.0
+clas1250,Classical Nahuatl,Uto-Aztecan,Hawaiian,0.0,,,
+coco1261,Cocopa,,Iroquois,0.0,,0,
+cogu1240,Cogui,,Hawaiian,0.0,,,
+coma1245,Comanche,Uto-Aztecan,Hawaiian,12.0,1,1,0.0
+copp1244,Copper Inuit,Eskimo-Aleut,Eskimo,12.0,0,0,0.0
+cree1270,Creek,,Crow,8.0,1,0,1.0
+crow1244,Crow,,Crow,8.0,1,0,1.0
+cube1242,Cubeo,,Iroquois,12.0,,,1.0
+cupe1243,Cupeño,Uto-Aztecan,Iroquois,6.0,0,0,0.6666666666666666
+cusc1236,Cusco Quechua,,Hawaiian,12.0,0,0,0.0
+czec1258,Czech,Indo-European,Eskimo,12.0,0,0,0.0
+dako1258,Dakota,,Iroquois,8.0,1,0,1.0
+dege1248,Degexit'an,,Hawaiian,0.0,,,
+dehu1237,Dehu,Austronesian,Hawaiian,0.0,,,
+dhuw1249,Dhuwal,Pama-Nyungan,Sudanese,12.0,1,1,0.0
+dier1241,Dieri,Pama-Nyungan,Iroquois,12.0,0,1,1.0
+dill1242,Dilling,Nubian,Descriptive,4.0,0,0,0.5
+ding1239,Ding,Atlantic-Congo,Iroquois,12.0,1,1,0.0
+dobu1241,Dobu,Austronesian,Iroquois,6.0,1,0,0.0
+dogr1252,Dogrib,,Hawaiian,8.0,1,1,0.125
+dual1243,Duala,Atlantic-Congo,Iroquois,9.0,0,0,0.3333333333333333
+dutc1256,Dutch,Indo-European,Eskimo,12.0,0,0,0.0
+east2447,East Futuna,Austronesian,Hawaiian,12.0,1,1,0.0
+ekar1243,Ekari,Nuclear Trans New Guinea,Iroquois,8.0,1,0,1.0
+enap1235,Panare,Cariban,Iroquois,12.0,1,1,0.0
+enga1252,Enga,Nuclear Trans New Guinea,Iroquois,4.0,1,0,1.0
+erzy1239,Erzya,Uralic,Eskimo,12.0,1,1,0.0
+esto1258,Estonian,Uralic,Descriptive,4.0,0,0,0.0
+eyak1241,Eyak,,Iroquois,0.0,,,
+fang1246,Fang (Equatorial Guinea),Atlantic-Congo,Omaha,12.0,1,1,0.0
+fipa1238,Fipa,Atlantic-Congo,Iroquois,6.0,0,0,1.0
+foii1241,Foi,East Kutubu,Iroquois,8.0,1,0,1.0
+fore1270,Fore,Nuclear Trans New Guinea,Iroquois,8.0,1,0,1.0
+gand1255,Ganda,Atlantic-Congo,Iroquois,3.0,0,0,0.0
+giry1241,Giryama,Atlantic-Congo,Sudanese,9.0,0,1,1.0
+gogo1263,Gogo,Atlantic-Congo,Iroquois,6.0,1,1,0.0
+gras1249,Grass Koiari,,Hawaiian,12.0,0,0,0.0
+gros1243,Gros Ventre,Algic,Hawaiian,8.0,1,1,0.5
+guja1252,Gujarati,Indo-European,Hawaiian,12.0,1,1,0.5
+gwic1235,Gwich'in,,Hawaiian,8.0,1,1,0.125
+haaa1252,Ha,Atlantic-Congo,Iroquois,12.0,1,0,1.0
+hanu1241,Hanunoo,Austronesian,Eskimo,12.0,0,0,0.0
+haus1257,Hausa,Afro-Asiatic,Iroquois,12.0,1,1,0.0
+hawa1245,Hawaiian,Austronesian,Hawaiian,12.0,1,1,0.0
+haya1250,Haya,Atlantic-Congo,Omaha,12.0,0,0,1.0
+hehe1240,Hehe,Atlantic-Congo,Iroquois,10.0,1,0,1.0
+here1253,Herero,Atlantic-Congo,Iroquois,12.0,1,1,0.0
+hida1246,Hidatsa,,Crow,8.0,1,0,1.0
+hopi1249,Hopi,Uto-Aztecan,Crow,0.0,1,,
+huic1243,Huichol,Uto-Aztecan,Hawaiian,0.0,,,
+hung1274,Hungarian,Uralic,Eskimo,12.0,0,0,0.0
+hupa1239,Hupa-Chilula,,Hawaiian,0.0,,,
+iatm1242,Iatmul,Sepik,Omaha,2.0,1,0,1.0
+iban1264,Iban,Austronesian,Eskimo,12.0,0,0,0.0
+icel1247,Icelandic,Indo-European,Descriptive,12.0,0,0,0.0
+ingr1248,Ingrian,Uralic,Descriptive,12.0,0,0,0.0
+iris1253,Irish,Indo-European,Eskimo,12.0,0,0,0.0
+java1254,Javanese,Austronesian,Eskimo,12.0,0,0,0.0
+jica1244,Jicarilla Apache,,Iroquois,12.0,1,1,0.0
+juho1239,"!Kung, Southeastern Ju, or Ju'hoan",Kxa,Eskimo,8.0,0,0,0.0
+kagu1239,Kagulu,Atlantic-Congo,Iroquois,6.0,0,0,0.0
+kala1399,Kalaallisut,,Eskimo,5.0,0,0,0.0
+kama1373,Kamayurá,Tupian,Iroquois,12.0,1,1,0.0
+kaon1241,Kaonde,Atlantic-Congo,Iroquois,8.0,1,1,0.0
+kapi1249,Kapingamarangi,Austronesian,Hawaiian,12.0,1,1,0.0
+kari1304,Kariyarra,Pama-Nyungan,Iroquois,12.0,1,0,1.0
+karo1304,Karok,,Hawaiian,0.0,,,
+kash1277,Kashmiri,Indo-European,Descriptive,12.0,0,0,1.0
+kawa1283,Kawaiisu,Uto-Aztecan,Hawaiian,0.0,,,
+kaza1248,Kazakh,Turkic,Omaha,7.0,1,1,0.7142857142857143
+kere1283,Kerewe,Atlantic-Congo,Hawaiian,0.0,,,
+khan1273,Kazym-Berezover-Suryskarer Khanty,Uralic,Omaha,12.0,0,0,0.0
+kick1244,Kickapoo,Algic,Omaha,8.0,0,0,1.0
+kiku1240,Kikuyu,Atlantic-Congo,Omaha,12.0,0,0,1.0
+kili1267,Kilivila,Austronesian,Crow,2.0,1,0,1.0
+kima1246,Kimaama,Kolopom,Hawaiian,0.0,,,
+kiow1264,Kiowa Apache,,Hawaiian,0.0,,,
+koal1240,Koalib,Heibanic,Hawaiian,4.0,1,1,0.0
+koda1255,Kodava,Dravidian,Iroquois,0.0,,0,
+kodi1247,Kodi-Gaura,Austronesian,Iroquois,0.0,,,
+kore1280,Korean,Koreanic,Eskimo,12.0,0,0,0.0
+kosr1238,Kosraean,Austronesian,Hawaiian,8.0,0,0,0.25
+koya1251,Koya,Dravidian,Iroquois,12.0,0,0,1.0
+kron1241,Krongo,Kadu,Descriptive,2.0,1,0,1.0
+kuii1252,Kui (India),Dravidian,Iroquois,6.0,1,1,0.0
+kumy1244,Kumyk,Turkic,Eskimo,12.0,0,0,0.0
+kuru1302,Kurukh,Dravidian,Hawaiian,2.0,1,1,0.0
+kute1249,Kutenai,,Hawaiian,0.0,0,,
+kwai1243,Kwaio,Austronesian,Hawaiian,8.0,1,1,0.0
+kwer1261,Kwere,Atlantic-Congo,Iroquois,0.0,,0,
+kwom1262,Kwoma,,Omaha,0.0,,,
+lake1258,Lake Miwok,,Omaha,6.0,,,1.0
+lako1247,Lakota,,Iroquois,8.0,1,0,1.0
+lala1264,Lala-Bisa,Atlantic-Congo,Iroquois,0.0,,,
+lamb1271,Lamba,Atlantic-Congo,Iroquois,12.0,1,0,1.0
+lati1261,Latin,Indo-European,Descriptive,12.0,0,0,0.0
+latv1249,Latvian,Indo-European,Descriptive,12.0,0,0,0.0
+laua1243,Lauan,Austronesian,Iroquois,12.0,1,0,1.0
+lele1270,Lele,Austronesian,Crow,0.0,,0,
+lipa1241,Lipan Apache,,Hawaiian,12.0,1,1,0.0
+lith1251,Lithuanian,Indo-European,Eskimo,12.0,0,0,0.0
+livv1244,Livonian,Uralic,Descriptive,0.0,0,0,
+lozi1239,Lozi,Atlantic-Congo,Hawaiian,10.0,1,1,0.0
+luba1250,Luba-Katanga,Atlantic-Congo,Iroquois,0.0,,,
+lubu1243,Lubuagan Kalinga,Austronesian,Eskimo,8.0,1,1,0.0
+lugu1238,Luguru,Atlantic-Congo,Crow,12.0,1,0,1.0
+luis1253,Luiseno-Juaneño,Uto-Aztecan,Iroquois,3.0,0,0,1.0
+lund1266,Lunda,Atlantic-Congo,Iroquois,10.0,1,0,1.0
+luva1239,Luvale,Atlantic-Congo,Iroquois,10.0,1,0,1.0
+macu1259,Macushi,Cariban,Iroquois,12.0,1,1,0.0
+mait1250,Maithili,Indo-European,Descriptive,12.0,0,0,1.0
+mako1251,Makonde,Atlantic-Congo,Iroquois,12.0,1,1,0.0
+mala1464,Malayalam,Dravidian,Iroquois,0.0,,,
+mala1479,Colloquial Malay,Austronesian,Hawaiian,12.0,1,1,0.0
+mana1295,Manam,Austronesian,Hawaiian,8.0,1,1,0.0
+mand1415,Mandarin Chinese,Sino-Tibetan,Descriptive,8.0,0,0,0.5
+mand1446,Mandan,,Crow,0.0,1,,
+mang1401,Mangareva,Austronesian,Hawaiian,10.0,1,1,0.0
+mans1258,Northern Mansi,Uralic,Mixed,12.0,1,1,0.0
+maor1246,Māori,Austronesian,Hawaiian,8.0,1,1,0.25
+mapu1245,Mapudungun,,Omaha,12.0,0,0,0.0
+maqu1238,Maquiritari,Cariban,Iroquois,12.0,0,0,0.0
+masa1299,Masaaba,Atlantic-Congo,Hawaiian,12.0,1,1,0.5
+mbal1257,Mbala,Atlantic-Congo,Iroquois,12.0,0,0,0.0
+mbya1239,Mbyá Guaraní,Tupian,Hawaiian,12.0,1,1,0.0
+meke1243,Mekeo,Austronesian,Hawaiian,0.0,,,
+meno1252,Menominee,Algic,Omaha,8.0,1,0,1.0
+meri1244,Meriam,,Iroquois,12.0,1,0,1.0
+mesc1238,Mescalero-Chiricahua Apache,,Hawaiian,12.0,1,1,0.25
+mesk1242,Meskwaki,Algic,Omaha,8.0,1,0,1.0
+miam1252,Miami,Algic,Omaha,8.0,1,0,1.0
+mikm1235,Mi'kmaq,Algic,Hawaiian,8.0,1,1,0.625
+mina1268,Minangkabau,Austronesian,Hawaiian,0.0,,,
+mode1248,Modern Greek,Indo-European,Eskimo,12.0,0,0,0.0
+mono1275,Mono (USA),Uto-Aztecan,Hawaiian,0.0,,,
+moro1285,Moro,Heibanic,Descriptive,2.0,1,1,0.0
+mort1237,Mortlockese,Austronesian,Crow,12.0,0,0,0.0
+mota1237,Mota,Austronesian,Crow,0.0,,0,
+motu1246,Motu,Austronesian,Hawaiian,8.0,1,1,0.0
+mpuo1241,Mbuun,Atlantic-Congo,Iroquois,12.0,0,0,0.0
+mudu1242,Muduapa,Austronesian,Iroquois,0.0,0,,
+mund1330,Mundurukú,Tupian,Mixed,10.0,1,1,0.2
+murr1258,Murriny Patha,,Iroquois,12.0,1,0,1.0
+naka1262,Nakanai,Austronesian,Iroquois,12.0,1,1,0.0
+namb1293,Nambo,,Iroquois,8.0,1,0,1.0
+nava1243,Navajo,,Iroquois,12.0,0,0,0.0
+nene1249,Tundra Nenets,Uralic,Eskimo,1.0,1,0,0.0
+ngan1291,Nganasan,Uralic,Mixed,4.0,1,1,0.0
+ngil1242,Ngile,Narrow Talodi,Iroquois,4.0,1,0,1.0
+ngon1269,Ngoni,Atlantic-Congo,Iroquois,0.0,,,
+ngul1246,Ngulu,Atlantic-Congo,Iroquois,12.0,1,1,0.0
+nina1238,Ninam,,Iroquois,12.0,0,0,0.0
+niue1239,Niuean,Austronesian,Hawaiian,12.0,1,1,0.0
+nort1551,North Northern Paiute,Uto-Aztecan,Hawaiian,8.0,1,1,0.0
+nort2671,North Saami,Uralic,Eskimo,4.0,0,0,0.0
+nort2839,North Ambrym,Austronesian,Sudanese,0.0,,0,
+nort2845,North Marquesan,Austronesian,Hawaiian,10.0,1,1,0.0
+nort2877,Northern Kankanay,Austronesian,Eskimo,0.0,,,
+nort2938,Northern Haida,,Crow,0.0,,,
+nort2944,Nunamiut,Eskimo-Aleut,Eskimo,12.0,0,0,0.0
+nort2952,Northeast Maidu,,Iroquois,12.0,1,0,1.0
+nort2959,Northern Tepehuan,Uto-Aztecan,Hawaiian,0.0,,,
+nort2966,Northern Pomo,,Omaha,6.0,0,0,0.8333333333333334
+nort2972,Northern Emberá,,Hawaiian,12.0,0,0,0.0
+nucl1235,Eastern Armenian,Indo-European,Descriptive,12.0,0,0,0.0
+nucl1301,Turkish,Turkic,Descriptive,12.0,0,0,0.0
+nucl1310,Burmese,Sino-Tibetan,Hawaiian,0.0,,,
+nucl1417,Igbo,Atlantic-Congo,Omaha,6.0,0,0,1.0
+nucl1479,Nuclear Woleaian,Austronesian,Hawaiian,0.0,1,,
+nucl1622,Marind,,Mixed,12.0,0,0,0.5
+nucl1643,Japanese,,Eskimo,12.0,0,0,0.0
+nucl1649,Southern-Coastal Tsimshian,,Iroquois,12.0,0,0,0.0
+nuer1246,Nuer,Nilotic,Descriptive,4.0,0,0,1.0
+nuuc1236,Nuu-chah-nulth,,Hawaiian,0.0,,,
+nyor1246,Nyoro,Atlantic-Congo,Omaha,12.0,1,0,1.0
+onaa1245,Selk'nam,,Eskimo,12.0,1,1,0.0
+onto1237,Luangiua,Austronesian,Hawaiian,12.0,1,1,0.0
+opat1246,Teguima,Uto-Aztecan,Eskimo,12.0,0,0,0.0
+oriy1255,Odia,Indo-European,Hawaiian,11.0,0,0,1.0
+orok1267,Orokolo,Eleman,Hawaiian,0.0,,0,
+otoo1241,Oto,,Omaha,8.0,1,0,1.0
+otta1242,Ottawa,Algic,Iroquois,8.0,1,0,1.0
+paiw1248,Paiwan,Austronesian,Hawaiian,12.0,1,1,0.0
+pala1344,Palauan,Austronesian,Hawaiian,12.0,0,0,1.0
+pana1305,Panamint,Uto-Aztecan,Hawaiian,12.0,1,1,0.0
+pawn1254,Pawnee,,Crow,8.0,1,0,1.0
+penr1237,Māngarongaro,Austronesian,Hawaiian,10.0,1,1,0.0
+phen1239,Phende,Atlantic-Congo,Crow,12.0,0,0,0.0
+pieg1239,Piegan,Algic,Hawaiian,8.0,1,0,1.0
+plai1258,Plains Cree,Algic,Iroquois,8.0,1,0,1.0
+pohn1238,Pohnpeian,Austronesian,Crow,0.0,0,,
+poko1261,Pokomo,Atlantic-Congo,Hawaiian,0.0,,,
+ponc1241,Ponca,,Omaha,8.0,1,0,1.0
+pota1247,Potawatomi,Algic,Omaha,0.0,1,,
+puka1242,Pukapuka,Austronesian,Hawaiian,12.0,1,1,0.0
+pume1238,Pumé,,Hawaiian,12.0,1,1,0.0
+puyu1239,Puyuma,Austronesian,Eskimo,0.0,,,
+quec1382,Quechan,,Iroquois,0.0,0,,
+rade1240,Rade,Austronesian,Crow,3.0,1,1,0.6666666666666666
+raka1237,Rakahanga-Manihiki,Austronesian,Hawaiian,8.0,1,1,0.0
+rapa1244,Rapanui,Austronesian,Hawaiian,8.0,1,1,0.0
+raro1241,Southern Cook Island Maori,Austronesian,Hawaiian,12.0,1,1,0.0
+renn1242,Rennell-Bellona,Austronesian,Iroquois,11.0,1,1,0.8181818181818182
+rotu1241,Rotuman,Austronesian,Hawaiian,12.0,1,1,0.0
+rund1242,Rundi,Atlantic-Congo,Iroquois,12.0,1,0,1.0
+russ1263,Russian,Indo-European,Eskimo,12.0,0,0,0.0
+saaa1240,Sa'a,Austronesian,Hawaiian,0.0,,0,
+saaa1241,Sa,Austronesian,Iroquois,8.0,1,0,1.0
+samo1305,Samoan,Austronesian,Hawaiian,12.0,1,1,0.0
+sang1330,Sangu (Tanzania),Atlantic-Congo,Iroquois,10.0,1,0,1.0
+sang1331,Sanga (Democratic Republic of Congo),Atlantic-Congo,Iroquois,0.0,,0,
+sans1269,Sanskrit,Indo-European,Hawaiian,12.0,1,1,0.25
+selk1253,Selkup,Uralic,Hawaiian,0.0,,,
+sene1264,Seneca,,Iroquois,8.0,1,0,1.0
+serb1264,Serbian Standard,Indo-European,Hawaiian,12.0,0,0,0.0
+seri1257,Seri,,Hawaiian,12.0,0,0,0.0
+serr1255,Serrano,Uto-Aztecan,Iroquois,0.0,,0,
+shas1239,Shasta,,Iroquois,6.0,1,0,1.0
+shaw1249,Shawnee,Algic,Omaha,8.0,1,0,1.0
+sher1255,Solu-Khumbu Sherpa,Sino-Tibetan,Omaha,0.0,,,
+shii1238,Shi,Atlantic-Congo,Iroquois,0.0,,0,
+shil1265,Shilluk,Nilotic,Descriptive,4.0,1,0,1.0
+shon1251,Shona,Atlantic-Congo,Omaha,0.0,,,
+siee1239,Sie,Austronesian,Iroquois,0.0,,0,
+sind1272,Sindhi,Indo-European,Descriptive,12.0,0,0,1.0
+sinh1246,Sinhala,Indo-European,Iroquois,8.0,1,0,1.0
+siri1273,Sirionó,Tupian,Crow,9.0,1,0,1.0
+siwa1245,Siwai,South Bougainville,Hawaiian,0.0,,,
+soga1242,Soga,Atlantic-Congo,Omaha,12.0,0,0,0.0
+song1299,Nsong,Atlantic-Congo,Iroquois,12.0,0,0,0.0
+song1300,Songoora,Atlantic-Congo,Hawaiian,4.0,1,1,0.0
+sout2857,Nahavaq,Austronesian,Crow,0.0,,,
+sout2869,Southwest Tanna,Austronesian,Iroquois,12.0,0,0,1.0
+sout2949,Southern Kiwai,Kiwaian,Iroquois,8.0,1,1,0.0
+sout2959,South Slavey,,Hawaiian,12.0,0,0,0.0
+sout2969,Southern Paiute,Uto-Aztecan,Hawaiian,6.0,0,0,0.0
+stan1288,Spanish,Indo-European,Eskimo,12.0,0,0,0.0
+stan1293,English,Indo-European,Eskimo,12.0,0,0,0.0
+suku1259,Suku,Atlantic-Congo,Iroquois,12.0,0,0,0.0
+suku1261,Sukuma,Atlantic-Congo,Crow,0.0,,,
+sumb1240,Sumbwa,Atlantic-Congo,Iroquois,0.0,,,
+tahi1242,Tahitian,Austronesian,Hawaiian,10.0,1,1,0.0
+tami1289,Tamil,Dravidian,Iroquois,8.0,1,0,1.0
+tana1285,Tanala,Austronesian,Iroquois,12.0,1,1,0.0
+tapi1254,Tapirapé,Tupian,Hawaiian,8.0,1,1,0.0
+telu1262,Telugu,Dravidian,Iroquois,12.0,1,0,1.0
+temb1276,Tenetehara,Tupian,Hawaiian,8.0,1,1,0.0
+term1237,Termanu,Austronesian,Iroquois,6.0,1,0,1.0
+tetu1245,Tetum,Austronesian,Hawaiian,0.0,,,
+tiko1237,Tikopia,Austronesian,Hawaiian,12.0,1,1,0.0
+tira1254,Tira,Heibanic,Descriptive,2.0,1,1,0.0
+tita1241,Titan,Austronesian,Mixed,0.0,,1,
+tivv1240,Tiv,Atlantic-Congo,Hawaiian,12.0,0,0,0.0
+tlin1245,Tlingit,,Crow,0.0,,,
+toba1269,Toba,,Hawaiian,12.0,1,1,0.0
+toda1252,Toda,Dravidian,Iroquois,12.0,0,0,0.0
+toke1240,Tokelau,Austronesian,Omaha,12.0,1,0,1.0
+tolo1259,Tolowa-Chetco,,Iroquois,0.0,0,0,
+tong1321,Tonga (Nyasa),Atlantic-Congo,Iroquois,0.0,1,,
+tong1325,Tonga (Tonga Islands),Austronesian,Hawaiian,12.0,1,1,0.0
+trum1247,Trumai,,Iroquois,0.0,,,
+tson1249,Tsonga,Atlantic-Congo,Omaha,6.0,1,0,1.0
+tswa1253,Tswana,Atlantic-Congo,Iroquois,0.0,,0,
+tuam1242,Tuamotuan,Austronesian,Hawaiian,10.0,1,1,0.0
+tuba1278,Tübatulabal,Uto-Aztecan,Hawaiian,0.0,,,
+tuca1252,Tucano,,Iroquois,0.0,,0,
+tuli1249,Tulishi,Kadu,Hawaiian,2.0,1,1,0.0
+tuva1244,Tuvalu,Austronesian,Hawaiian,12.0,0,0,0.0
+tzel1254,Tzeltal,,Omaha,12.0,0,0,0.0
+umbu1257,Umbundu,Atlantic-Congo,Iroquois,0.0,,0,
+umbu1258,Umbu-Ungu,Nuclear Trans New Guinea,Iroquois,12.0,1,0,1.0
+uppe1274,Upper Michigan-Wisconsin Chippewa,Algic,Iroquois,8.0,0,0,1.0
+utee1244,Ute,Uto-Aztecan,Hawaiian,8.0,1,1,0.0
+vend1245,Venda,Atlantic-Congo,Iroquois,0.0,,0,
+veps1250,Veps,Uralic,Descriptive,4.0,0,0,0.0
+wail1244,Eel River Athabaskan,,Hawaiian,0.0,,1,
+waiw1244,Waiwai,Cariban,Iroquois,12.0,1,1,0.0
+wall1255,Walloon,Indo-European,Eskimo,12.0,0,0,0.0
+wall1257,East Uvean,Austronesian,Hawaiian,8.0,1,1,0.0
+wang1291,Ngiyambaa,Pama-Nyungan,Iroquois,12.0,0,0,0.0
+wapi1253,Wapishana,Arawakan,Iroquois,12.0,0,0,0.0
+wapp1239,Wappo,,Crow,0.0,,,
+warl1254,Warlpiri,Pama-Nyungan,Iroquois,12.0,1,1,0.75
+waro1242,Waropen,Austronesian,Iroquois,0.0,,0,
+wayu1243,Wayuu,Arawakan,Crow,12.0,1,1,0.0
+west1508,Western Low Navarrese,,Eskimo,12.0,0,0,0.0
+west2386,Western Panjabi,Indo-European,Descriptive,12.0,0,0,0.0
+west2615,Western Apache,,Iroquois,12.0,1,1,0.25
+west2618,Western Canadian Inuktitut,,Hawaiian,0.0,,,
+west2622,Western Shoshoni,Uto-Aztecan,Hawaiian,,,,
+wich1264,Wichí Lhamtés Güisnay,,Hawaiian,0.0,,,
+wikm1247,Wik-Mungkan,Pama-Nyungan,Iroquois,0.0,,0,
+wiyo1248,Wiyot,Algic,Eskimo,12.0,,,0.0
+woge1237,Wogeo,Austronesian,Iroquois,8.0,1,0,1.0
+wyan1247,Huron-Wyandot,,Iroquois,8.0,1,0,1.0
+yaka1269,Yaka-Pelende-Lonzo,Atlantic-Congo,Iroquois,12.0,0,0,0.75
+yama1264,Yámana,,Eskimo,12.0,0,0,0.0
+yami1254,Yami,Austronesian,Eskimo,12.0,0,0,0.0
+yaoo1241,Yao,Atlantic-Congo,Iroquois,0.0,,,
+yaqu1251,Yaqui,Uto-Aztecan,Hawaiian,0.0,,,
+yele1255,Yele (Yélî Dnye),,Crow,12.0,1,0,1.0
+yuca1254,Yucatec Maya,,Hawaiian,0.0,0,1,
+yuki1243,Northern Yukian,,Hawaiian,0.0,,,
+yuro1248,Yurok,Algic,Hawaiian,12.0,1,1,0.0
+zulu1248,Zulu,Atlantic-Congo,Iroquois,12.0,1,0,1.0
+zuni1245,Zuni,,Crow,0.0,,,

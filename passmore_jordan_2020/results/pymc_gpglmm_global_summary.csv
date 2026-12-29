@@ -1,0 +1,8 @@
+Model,N_Glottocodes,N_Families,Beta_Mean,Beta_SD,HDI_3%,HDI_97%,P_Beta_Gt_0,Sigma_Phylo,Sigma_Space,Sigma_Fam_Int,Sigma_Fam_Slope,Max_Rhat
+para_neq_cross ~ Norm_Unilineal,226,27,4.39,1.049,2.43,6.337,1.0,4.99,4.546,0.785,0.753,1.0
+para_neq_cross ~ Norm_Matrilineal,226,27,1.961,1.248,-0.467,4.2,0.943,5.297,4.581,0.931,0.889,1.0
+para_neq_cross ~ Norm_Patrilineal,226,27,3.537,1.096,1.404,5.599,0.99975,5.344,4.277,0.881,0.813,1.0
+para_neq_cross ~ Norm_CrossCousin_Perm,209,27,1.676,1.146,-0.475,3.802,0.924,5.493,4.371,0.904,0.839,1.01
+sib_eq_cross ~ Norm_Bilateral,225,27,-0.059,0.696,-1.391,1.237,0.4635,1.68,0.594,1.312,1.044,1.01
+sib_eq_cross ~ Norm_Neolocal,222,27,-2.03,1.166,-4.235,0.101,0.03725,1.545,0.573,1.334,0.792,1.01
+sib_eq_cross ~ Norm_NoFirstCousin,208,27,0.713,0.573,-0.401,1.759,0.90675,1.755,0.669,1.203,0.667,1.0
