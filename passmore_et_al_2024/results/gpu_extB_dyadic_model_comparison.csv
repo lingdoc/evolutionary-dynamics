@@ -1,0 +1,4 @@
+Model,N_Societies,N_Dyads,ELPD_WAIC,SE,p_WAIC,Delta_ELPD_vs_Best
+1. Geography Only,925,427350,-383615.4,587.1,923.9,-602.7000000000116
+2. Bouckaert (2026) Ancestry Only,925,427350,-387881.1,596.3,928.6,-4868.399999999965
+3. Joint Spatial + Bouckaert (2026),925,427350,-383012.7,587.9,931.6,0.0

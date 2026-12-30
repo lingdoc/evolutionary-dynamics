@@ -1,0 +1,12 @@
+Trait,N_Songs,N_Societies,Var_Phylo_B26_%,Var_Family_%,Var_Spatial_%,Var_Society_Inertia_%,Var_WithinSoc_Song_%,LogLik,Short_Label,Lomax_Dimension,Kappa_Set1
+Song_PC1,5470,949,1.48,0.0,29.15,22.29,47.07,-592.68,Song PC1 (Global Axis 1),Multivariate PCA,
+Song_PC2,5470,949,7.45,0.0,23.3,23.78,45.47,-809.18,Song PC2 (Polyphony / Vocal),Multivariate PCA,
+Song_PC3,5470,949,0.0,1.62,19.83,19.0,59.55,-1251.48,Song PC3 (Rhythm / Texture),Multivariate PCA,
+Song_PC4,5470,949,3.62,4.84,19.73,23.9,47.91,-797.72,Song PC4 (Vocal Style 1),Multivariate PCA,
+Song_PC5,5470,949,1.4,0.0,11.19,24.92,62.49,-1485.99,Song PC5 (Vocal Style 2),Multivariate PCA,
+line_32,5470,949,6.22,1.76,5.33,13.45,73.24,-1829.39,Vocal pitch (register),Dynamics,0.46
+line_21,5470,949,9.82,0.0,15.73,14.19,60.26,-1254.43,Interval size,Melody & Polyphony,0.49
+line_15,5470,949,0.57,0.06,3.87,11.63,83.87,-1940.67,Melodic shape,Melody & Polyphony,0.3
+line_37,5470,949,6.56,0.28,22.29,20.08,50.8,-855.56,Enunciation,Differentiation,0.48
+line_23,5470,949,2.7,0.0,34.19,21.53,41.58,-420.8,Embellishment,Differentiation / Ornamentation,0.7
+line_31,5470,949,1.46,0.0,28.78,17.0,52.75,-988.48,Glottal,Ornamentation,0.28

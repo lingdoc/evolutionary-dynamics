@@ -1,0 +1,11 @@
+Scenario / Subset,Dimension,n,Families,Cat_TSI_Status,TSI_to_Gamma,Mantel_Lang_r,Mantel_Gen_r,Mantel_Geo_r,Part_Lang_r,Part_Lang_p,Part_Gen_r,Part_Gen_p,Part_Geo_r,Part_Geo_p
+Full Matched (n=117),Differentiation,117,38,ALERT,0.98,0.2032,0.2328,0.1703,0.0794,0.06,0.082,0.056,0.034,0.338
+Direct Glottocode (n=50),Differentiation,50,19,PASS,1.58,0.2086,0.2344,0.1966,0.0875,0.135,0.0685,0.29,0.0769,0.148
+Full Matched (n=117),Dynamics,117,38,ALERT,0.98,0.0522,0.0534,0.0209,0.0197,0.675,0.0305,0.526,-0.0162,0.673
+Direct Glottocode (n=50),Dynamics,50,19,PASS,1.58,-0.0165,-0.0528,-0.0463,0.0203,0.79,-0.0368,0.661,-0.0149,0.807
+Full Matched (n=117),Ornamentation,117,38,ALERT,0.98,0.0457,-0.0174,0.0731,0.1012,0.012,-0.1339,0.002,0.1348,0.001
+Direct Glottocode (n=50),Ornamentation,50,19,PASS,1.58,0.0586,0.0513,0.1598,0.0535,0.29,-0.0813,0.135,0.1685,0.002
+Full Matched (n=117),Rhythm,117,38,ALERT,0.98,0.179,0.2058,0.1402,0.0658,0.155,0.082,0.08,0.015,0.7
+Direct Glottocode (n=50),Rhythm,50,19,PASS,1.58,0.2019,0.2202,0.0591,0.0711,0.303,0.1522,0.053,-0.0929,0.131
+Full Matched (n=117),Tension,117,38,ALERT,0.98,0.113,0.0006,-0.0032,0.1481,0.002,-0.0877,0.034,0.0273,0.436
+Direct Glottocode (n=50),Tension,50,19,PASS,1.58,0.0771,-0.0028,0.0188,0.1061,0.076,-0.0774,0.234,0.0384,0.471

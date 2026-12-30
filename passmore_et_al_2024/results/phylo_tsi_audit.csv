@@ -1,0 +1,18 @@
+Dataset / Subset,n_soc,n_tips,Families,Spatial_km,TSI,Gamma,TSI_to_Gamma,Spatial_Comp,Struct_Comp,Spatial_P_iso,Struct_P_iso,Status
+Phylo: All GJB Societies on Tree (500 km),616,543,113,500.0,0.001287,0.014762,0.09,130,70,0.1088,0.0325,ALERT
+Phylo: 2+ Songs on Tree (500 km),478,433,99,500.0,0.001309,0.015609,0.08,123,78,0.1444,0.0586,ALERT
+Phylo: Matched Global 2+ Songs (500 km),117,117,38,500.0,0.000645,0.019067,0.03,76,64,0.4786,0.3077,ALERT
+Phylo: Matched Global 2+ Songs (1000 km),117,117,38,1000.0,0.004702,0.013759,0.34,42,17,0.2137,0.0256,ALERT
+Phylo: Matched Direct Glottocodes Only (500 km),50,50,19,500.0,0.003686,0.018452,0.2,44,15,0.78,0.08,ALERT
+Phylo: Matched 10+ Songs (500 km),40,40,20,500.0,0.001518,0.016934,0.09,34,21,0.75,0.25,ALERT
+Phylo: Matched SCCS Sample (500 km),20,20,14,500.0,0.001934,0.014358,0.13,18,13,0.8,0.35,ALERT
+Phylo Matched Region: Africa (500 km),19,19,9,500.0,0.009842,0.012686,0.78,14,7,0.5263,0.1579,ALERT
+Phylo Matched Region: Central Asia (500 km),7,7,3,500.0,0.032865,0.009316,3.53,6,3,0.7143,0.2857,PASS
+Phylo Matched Region: East Asia (500 km),7,7,5,500.0,0.021606,0.008482,2.55,5,3,0.4286,0.0,PASS
+Phylo Matched Region: Europe (500 km),26,26,4,500.0,0.005202,0.009911,0.52,12,11,0.3077,0.2308,ALERT
+Phylo Matched Region: North America (500 km),6,6,4,500.0,0.021608,0.00973,2.22,6,3,1.0,0.1667,PASS
+Phylo Matched Region: North Eurasia (500 km),6,6,5,500.0,0.010677,0.008524,1.25,5,4,0.6667,0.5,PASS
+Phylo Matched Region: Oceania (500 km),10,10,3,500.0,0.015038,0.006857,2.19,4,4,0.2,0.2,PASS
+Phylo Matched Region: South Asia (500 km),7,7,3,500.0,0.023574,0.008482,2.78,5,3,0.4286,0.1429,PASS
+Phylo Matched Region: Southeast Asia (500 km),12,12,5,500.0,0.01157,0.008277,1.4,6,5,0.3333,0.0833,PASS
+Phylo Matched Region: Western Asia (500 km),10,10,5,500.0,0.014962,0.008565,1.75,7,5,0.6,0.3,PASS

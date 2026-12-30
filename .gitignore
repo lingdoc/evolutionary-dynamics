@@ -5,3 +5,6 @@ __pycache__/
 
 # macOS
 .DS_Store
+
+# Local exploratory work and raw unpruned archives
+**/scratch/

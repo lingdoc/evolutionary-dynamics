@@ -1,0 +1,10 @@
+Scenario / Subset,Dimension,n,Families,Cat_TSI_Status,TSI_to_Gamma,Mantel_Lang_r,Mantel_Gen_r,Mantel_Geo_r,Part_Lang_r,Part_Lang_p,Part_Gen_r,Part_Gen_p,Part_Geo_r,Part_Geo_p
+1. Full Matched Global Sample (n=117),Musical,117,38,ALERT,0.98,0.2231,0.2172,0.1638,0.1208,0.012,0.0443,0.335,0.0487,0.203
+2. Direct Glottocode Matches Only (n=50),Musical,50,19,PASS,1.58,0.2726,0.2718,0.1628,0.134,0.0565,0.105,0.226,0.0077,0.916
+3. Proxy Glottocode Matches Only (n=67),Musical,67,28,ALERT,0.81,0.1804,0.1921,0.1593,0.0917,0.167,0.0337,0.564,0.0534,0.307
+4. Connected Language Families (Size >= 3),Musical,81,9,PASS,3.6,0.2428,0.2095,0.1778,0.1502,0.0025,0.0157,0.793,0.05,0.367
+5. Major Macro-Families Only (Size >= 5),Musical,75,7,PASS,4.19,0.2382,0.2002,0.157,0.1468,0.0075,0.0213,0.7465,0.0281,0.644
+6. Region: Europe (n=26),Musical,26,4,PASS,28.87,0.0503,0.1149,0.2159,-0.0103,0.937,0.0029,0.9815,0.1828,0.052
+7. Region: Africa (n=19),Musical,19,9,PASS,4.1,0.178,0.2464,0.205,0.0505,0.701,0.148,0.3875,0.1583,0.228
+8. Region: Southeast Asia (n=12),Musical,12,5,PASS,11.66,0.0677,0.5247,0.4627,0.0336,0.8175,0.4362,0.0125,0.336,0.0635
+9. Region: Oceania (n=10),Musical,10,3,PASS,47.76,-0.0364,0.0381,0.1771,0.0055,0.982,0.0132,0.9595,0.1707,0.465

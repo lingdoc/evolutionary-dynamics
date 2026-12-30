@@ -1,0 +1,38 @@
+OU_Phylo_%,Spatial_%,Soc_Inertia_%,WithinSoc_Song_%,OU_HalfLife_kyr,Spatial_Scale_km,Trait,var_num,Variable_Name,Short_Label,Lomax_Dimension,Kappa_Set1,R_Set1
+31.88,66.48,0.03,1.61,0.02,20000.0,line_8,8,Tonal blend of the orchestra,Orchestra tonal blend,Group & Orchestra Org.,0.75,0.75
+14.21,17.0,12.38,56.41,4.824,539.0,line_22,22,Polyphonic type,Polyphonic type,Melody & Polyphony,0.78,0.8
+12.26,17.45,10.66,59.63,5.049,2425.0,line_21,21,Interval size,Interval size,Melody & Polyphony,0.49,0.52
+11.95,35.9,14.01,38.14,1.985,1871.0,line_34,34,Nasality,Nasality,Tension,0.09,0.26
+10.21,19.1,21.97,48.72,9.438,1375.0,line_10,10,Repetition of text,Repetition of text,Differentiation,0.65,0.67
+9.12,4.07,12.4,74.41,15.625,972.0,line_32,32,Vocal pitch (register),Vocal pitch (register),Dynamics,0.46,0.49
+8.94,21.02,24.78,45.26,3.95,1989.0,line_33,33,Vocal width,Vocal width,Tension,-0.1,-0.12
+8.48,19.3,19.27,52.95,6.983,1355.0,line_37,37,Enunciation,Enunciation,Differentiation,0.48,0.49
+8.33,15.28,21.22,55.17,5.137,1854.0,line_30,30,Tremolo,Tremolo,Differentiation,0.27,0.4
+7.48,13.76,21.71,57.04,3.463,957.0,line_12,12,Rhythmic relationship within the vocal group,Vocal rhythmic relation,Rhythm & Text,0.66,0.74
+7.41,13.58,13.53,65.47,4.988,2702.0,line_17,17,Phrase length,Phrase length,Rhythm,0.4,0.46
+7.27,11.36,15.75,65.62,1.308,1399.0,line_25,25,Volume,Volume,Dynamics,0.59,0.65
+6.94,8.22,27.52,57.32,0.478,671.0,line_27,27,Rubato: orchestra,Rubato: orchestra,Performance & Vocal Style,0.23,0.2
+6.88,33.49,18.68,40.95,2.983,2065.0,line_23,23,Embellishment,Embellishment,Differentiation / Ornamentation,0.7,0.7
+6.78,2.36,6.15,84.72,0.088,2119.0,line_15,15,Melodic shape,Melodic shape,Melody & Polyphony,0.3,0.41
+6.36,8.09,16.52,69.02,5.496,1067.0,line_36,36,Accent,Accent,Dynamics,0.35,0.35
+6.21,9.84,8.64,75.31,1.458,1450.0,line_11,11,Overall rhythm: vocal,Overall rhythm: vocal,Rhythm,0.66,0.69
+5.95,17.48,19.91,56.67,5.723,1695.0,line_1,1,The social organization of the vocal group,Vocal group social org.,Group & Orchestra Org.,0.68,0.87
+5.92,10.72,17.02,66.34,3.837,968.0,line_20,20,Melodic range,Melodic range,Melody & Polyphony,0.64,0.64
+5.91,18.45,25.11,50.52,1.807,980.0,line_4,4,Musical organization of the vocal part,Vocal musical org.,Group & Orchestra Org.,0.94,0.94
+5.83,12.87,10.43,70.88,1.37,976.0,line_18,18,Number of phrases,Number of phrases,Melody & Polyphony,0.57,0.56
+5.58,12.48,18.68,63.25,4.339,1083.0,line_13,13,Overall rhythm: orchestra,Overall rhythm: orchestra,Rhythm & Text,0.93,0.9
+5.56,17.15,19.43,57.85,5.432,452.0,line_35,35,Rasp,Rasp,Dynamics / Tension,0.29,0.31
+5.56,15.7,14.77,63.97,0.107,2596.0,line_9,9,Rhythmic coordination of the orchestra,Orchestra rhythmic coord.,Group & Orchestra Org.,0.88,0.88
+5.46,16.68,22.49,55.36,6.596,1618.0,line_7,7,Musical organization of the orchestra,Orchestra musical org.,Group & Orchestra Org.,0.92,0.95
+5.38,12.89,24.23,57.5,0.419,2886.0,line_14,14,Rhythmic relationship within the orchestra,Orchestra rhythmic relation,Rhythm & Text,0.82,0.85
+5.15,16.91,14.09,63.84,7.88,1828.0,line_29,29,Melisma,Melisma,Ornamentation / Tension,0.63,0.67
+5.07,14.12,17.93,62.88,6.827,1551.0,line_28,28,Glissando,Glissando,Ornamentation,0.19,0.21
+4.85,26.13,22.14,46.89,2.24,1511.0,line_5,5,Tonal blend of the vocal group,Vocal tonal blend,Group & Orchestra Org.,0.85,0.86
+4.68,31.34,13.52,50.45,1.627,1879.0,line_31,31,Glottal,Glottal,Ornamentation,0.28,0.31
+4.67,15.41,11.15,68.77,0.506,2466.0,line_26,26,Rubato: vocal,Rubato: vocal,Performance & Vocal Style,0.49,0.5
+4.35,7.17,5.51,82.96,2.386,959.0,line_19,19,Position of final tone,Position of final tone,Melody & Polyphony,0.06,0.09
+4.24,9.12,21.78,64.86,2.782,553.0,line_16,16,Melodic form,Melodic form,Melody & Polyphony,0.6,0.6
+3.48,24.36,21.17,50.99,2.038,1313.0,line_6,6,Rhythmic coordination of the vocal group,Vocal rhythmic coord.,Group & Orchestra Org.,0.8,0.81
+3.39,11.61,18.31,66.69,0.115,1734.0,line_2,2,Relationship of orchestra to vocal parts,Orchestra–vocal relationship,Group & Orchestra Org.,0.77,0.69
+2.43,29.96,16.52,51.09,0.772,5889.0,line_3,3,﻿Social organization of the orchestra,﻿Social organization of the orchestra,Group & Orchestra Org.,0.7,0.7
+0.31,13.55,18.35,67.79,1.351,2309.0,line_24,24,Tempo,Tempo,Rhythm,0.34,0.4

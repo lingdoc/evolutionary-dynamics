@@ -1,0 +1,6 @@
+Parameter,mean,sd,hdi_3%,hdi_97%,mcse_mean,mcse_sd,ess_bulk,ess_tail,r_hat,P_Gt_0,Sensitivity_Regime,N_Societies,N_Dyads
+b_same_fam,-0.122,0.004,-0.128,-0.115,0.0,0.0,2132.0,1158.0,1.0,0.0,Baseline: All 37 Traits (n=925),925,427350
+b_phylo_within,0.021,0.003,0.016,0.026,0.0,0.0,3923.0,1295.0,1.01,1.0,Baseline: All 37 Traits (n=925),925,427350
+b_geo_log,0.104,0.001,0.102,0.106,0.0,0.0,2045.0,1460.0,1.0,1.0,Baseline: All 37 Traits (n=925),925,427350
+sigma_soc,0.565,0.01,0.549,0.582,0.002,0.002,21.0,49.0,1.1,1.0,Baseline: All 37 Traits (n=925),925,427350
+sigma_eps,0.592,0.001,0.591,0.593,0.0,0.0,1627.0,967.0,1.0,1.0,Baseline: All 37 Traits (n=925),925,427350
