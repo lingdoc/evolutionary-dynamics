@@ -2,8 +2,8 @@
 
 * **Domain:** Cultural Evolution / Global & Multi-Clade Kinship Systems (*n* = 176 in original 3-family sample → *n* = 337 global EA sample across 31 families → *n* = 250 structurally coded across 27 families)
 * **Primary Target Study:** Passmore & Jordan (2020), *No universals in the cultural evolution of kinship terminology*, *Evolutionary Human Sciences*, 2:e42 ([DOI: 10.1017/ehs.2020.41](https://doi.org))
-* **Original Archive Source:** Zenodo v1.1 (`SamPassmore/PassmoreJordan2018`, published January 14, 2020; [zenodo.org/records/3607407](https://zenodo.org); [DOI: 10.5281/zenodo.3607407](https://doi.org))
-* **Global Expansion & Phylogenetic Sources:** Kinbank v1.2 ([DOI: 10.5281/zenodo.13336797](https://doi.org)), D-PLACE Ethnographic Atlas v3.3 ([DOI: 10.5281/zenodo.10180923](https://doi.org)), Bouckaert (2026) global phylogeny (`global_mcc.tree`), and GLED (2022) family trees (`20221127`).
+* **Original Archive Source:** Zenodo v1.1 (`SamPassmore/PassmoreJordan2018`, published January 14, 2020; [zenodo.org/records/3607407](https://zenodo.org/records/3607407); [DOI: 10.5281/zenodo.3607407](https://doi.org/10.5281/zenodo.3607407))
+* **Global Expansion & Phylogenetic Sources:** Kinbank v1.2 ([DOI: 10.5281/zenodo.18501543](https://doi.org/10.5281/zenodo.18501543)), D-PLACE Ethnographic Atlas v3.3 ([DOI: 10.5281/zenodo.18229037](https://doi.org/10.5281/zenodo.18229037); specifically Murdock's *Ethnographic Atlas* [DOI: 10.5281/zenodo.17984267](https://doi.org/10.5281/zenodo.17984267)), Bouckaert (2026) [global phylogeny](https://github.com/rbouckaert/global-language-tree-pipeline/releases) (`global_mcc.tree`), and GLED (2022) [family trees](https://github.com/tresoldi/gled/tree/r20221127) (`20221127`).
 
 ---
 
@@ -83,5 +83,5 @@ python 10_plot_forest_summary.py
 ## Attribution
 
 * Original kinship data and trees from Passmore & Jordan (2020; Zenodo v1.1 [zenodo.org/records/3607407](https://zenodo.org/records/3607407)).
-* Global lexical kinship forms from Kinbank v1.2 ([zenodo.org/records/13336797](https://zenodo.org/records/13336797)) and ethnographic variables from D-PLACE Ethnographic Atlas v3.3 ([zenodo.org/records/13336797](https://zenodo.org/records/13336797)).
-* Global language phylogenies from Bouckaert et al. (2026) ([github](https://github.com/rbouckaert/global-language-tree-pipeline/releases)) and GLED ([zenodo.org/records/13336797](https://zenodo.org/records/13336797)).
+* Global lexical kinship forms from Kinbank v1.2 ([zenodo.org/records/18501543](https://zenodo.org/records/18501543)) and ethnographic variables from D-PLACE Ethnographic Atlas v3.3 ([zenodo.org/records/18229037](https://zenodo.org/records/18229037) [zenodo.org/records/17984267](https://zenodo.org/records/17984267)).
+* Global language phylogenies from Bouckaert et al. (2026) ([github](https://github.com/rbouckaert/global-language-tree-pipeline/releases)) and GLED ([zenodo.org/records/7368116](https://zenodo.org/records/7368116)).
