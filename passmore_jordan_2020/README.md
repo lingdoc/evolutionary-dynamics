@@ -1,8 +1,8 @@
 # Passmore & Jordan (2020) — Cultural Evolution of Kinship Terminology
 
 * **Domain:** Cultural Evolution / Global & Multi-Clade Kinship Systems (*n* = 176 in original 3-family sample → *n* = 337 global EA sample across 31 families → *n* = 250 structurally coded across 27 families)
-* **Primary Target Study:** Passmore & Jordan (2020), *No universals in the cultural evolution of kinship terminology*, *Evolutionary Human Sciences*, 2:e42 ([DOI: 10.1017/ehs.2020.41](https://doi.org))
-* **Original Archive Source:** Zenodo v1.1 (`SamPassmore/PassmoreJordan2018`, published January 14, 2020; [zenodo.org/records/3607407](https://zenodo.org/records/3607407); [DOI: 10.5281/zenodo.3607407](https://doi.org/10.5281/zenodo.3607407))
+* **Primary Target Study:** Passmore & Jordan (2020), *No universals in the cultural evolution of kinship terminology*, *Evolutionary Human Sciences*, 2:e42 ([DOI: 10.1017/ehs.2020.41](https://doi.org/10.1017/ehs.2020.41))
+* **Original Archive Source:** Zenodo v1.1 (`SamPassmore/PassmoreJordan2018`, published January 14, 2020; [DOI: 10.5281/zenodo.3607407](https://doi.org/10.5281/zenodo.3607407))
 * **Global Expansion & Phylogenetic Sources:** Kinbank v1.2 ([DOI: 10.5281/zenodo.18501543](https://doi.org/10.5281/zenodo.18501543)), D-PLACE Ethnographic Atlas v3.3 ([DOI: 10.5281/zenodo.18229037](https://doi.org/10.5281/zenodo.18229037); specifically Murdock's *Ethnographic Atlas* [DOI: 10.5281/zenodo.17984267](https://doi.org/10.5281/zenodo.17984267)), Bouckaert (2026) [global phylogeny](https://github.com/rbouckaert/global-language-tree-pipeline/releases) (`global_mcc.tree`), and GLED (2022) [family trees](https://github.com/tresoldi/gled/tree/r20221127) (`20221127`).
 
 ---
