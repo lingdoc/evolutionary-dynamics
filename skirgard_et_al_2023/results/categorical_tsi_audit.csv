@@ -1,0 +1,13 @@
+Dataset / Subset,n,Families,Spatial_km,TSI,Gamma,TSI_to_Gamma,Spatial_Comp,Struct_Comp,Spatial_P_iso,Struct_P_iso,Status
+"Glottolog v4.4 Global (n=1404, 250 km)",1404,153,250.0,0.016076,0.015088,1.07,300,153,0.1432,0.052,PASS
+"Glottolog v4.4 Global (n=1404, 500 km)",1404,153,500.0,0.016076,0.01284,1.25,116,153,0.0491,0.052,PASS
+"Glottolog v4.4 Global (n=1404, 1000 km)",1404,153,1000.0,0.016076,0.01284,1.25,27,153,0.0107,0.052,PASS
+"Glottolog v5.4 Global (n=1404, 500 km)",1404,154,500.0,0.016043,0.01284,1.25,118,154,0.0499,0.0527,PASS
+"Glottolog v5.4 Global (n=1404, 1000 km)",1404,154,1000.0,0.016043,0.01284,1.25,30,154,0.0128,0.0527,PASS
+"Complete-Case Only (0% NA, v5.4, 500 km)",224,53,500.0,0.023898,0.014525,1.65,79,53,0.2277,0.125,PASS
+Macroarea v5.4: Africa (500 km),279,24,500.0,0.093704,0.007099,13.2,18,24,0.043,0.0287,PASS
+Macroarea v5.4: Australia (500 km),41,15,500.0,0.069819,0.007855,8.89,7,15,0.0488,0.2439,PASS
+Macroarea v5.4: Eurasia (500 km),422,23,500.0,0.05867,0.009135,6.42,38,23,0.0498,0.0142,PASS
+Macroarea v5.4: North America (500 km),144,29,500.0,0.019936,0.012321,1.62,17,29,0.0625,0.0694,PASS
+Macroarea v5.4: Papunesia (500 km),400,36,500.0,0.148858,0.005041,29.53,26,36,0.045,0.0575,PASS
+Macroarea v5.4: South America (500 km),114,35,500.0,0.009583,0.014345,0.67,9,35,0.0526,0.1579,ALERT
